@@ -8,7 +8,7 @@ Open Eclipse and import the project you've just cloned. Go to File -> Import -> 
 
 **You will need appcompat v7.** 
 
-**Tutorial:** http://developer.android.com/tools/support-library/setup.html#libs-with-res
+Tutorial from Android Developer: http://developer.android.com/tools/support-library/setup.html#libs-with-res
 
 Extract it and import the "library" project into your workspace (using Import -> Existing Android code into workspace). Then rename the project to android-support-v7-appcompat
 
