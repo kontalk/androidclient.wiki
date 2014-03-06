@@ -12,7 +12,7 @@ Extract it and import the "library" project into your workspace (using Import ->
 
 Now go to Kontalk project properties -> Android section and:
 
-In Libraries section, android-support-v7-appcompat will be most probably marked with a red sign. Remove it and add it again selecting your imported ActionBarSherlock? project.
+In Libraries section, android-support-v7-appcompat will be most probably marked with a red sign. Remove it and add it again selecting your imported android-support-v7-appcompat project.
 Check that Android Build Target is API level 17 (4.2.2)
 
 If the project has the following error message: "Jar mismatch, please fix your project dependencies" try to clean android-support-v7-appcompat project, and rebuild it.
