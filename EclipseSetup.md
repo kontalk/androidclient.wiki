@@ -6,7 +6,7 @@ First of all checkout Kontalk Android client from git repository with the follow
 
 Open Eclipse and import the project you've just cloned. Go to File -> Import -> Existing project into workspace. As you can see the project contains a few build errors, don't panic, just proceed with this guide.
 
-You will need appcompat.
+**You will need appcompat v7. Tutorial:** http://developer.android.com/tools/support-library/setup.html#libs-with-res
 
 Extract it and import the "library" project into your workspace (using Import -> Existing Android code into workspace). Then rename the project to android-support-v7-appcompat
 
