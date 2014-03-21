@@ -1,7 +1,8 @@
 This is the official Kontalk client for Android.
 
 ### Contribute ###
-If you want to contribute to the development, pulls are welcome of course. Please follow our [[development rules]]. A quick tutorial for setting up an Eclipse environment can be found [here](Configure-Kontalk-Android-client-in-Eclipse).
+If you want to contribute to the development, pulls are welcome of course. Please follow our [[development rules]].  
+A quick tutorial for setting up an Eclipse environment can be found [here](Configure-Kontalk-Android-client-in-Eclipse).
 
 ### Dependencies ###
 Most are included in the repository but will be removed after the switch to Gradle.
