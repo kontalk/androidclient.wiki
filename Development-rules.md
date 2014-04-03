@@ -19,4 +19,4 @@ else {
     ...
 }
 ```
-For the rest, just follow the existing code :)
+For the rest, just follow the existing code :-)
