@@ -5,12 +5,6 @@
  * next, when ask to select the project folder of client-common-java select an arbitrary empty directory (we will deal with that later)
  * finish -> the project will be generated
 
-* if youre using the Android SDK of Android studio install
- * Extras->Google Play Services
- * Extras->Google Repository
-
-in the SDK manager.
-
 * add client-common-java:
 add the correct source folder to the 'android' section of you "app/build.gradle" file:
 
