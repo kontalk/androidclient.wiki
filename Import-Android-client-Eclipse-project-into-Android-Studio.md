@@ -25,7 +25,7 @@ add the correct source folder to the 'android' section of you "app/build.gradle"
 
 listed under dependencies.
 
- * copy the gcm.jar library of your old eclipse project into 'app/libs/' and add it to 'app/build.grade' :
+ * copy the gcm.jar library of your old eclipse project into 'app/libs/' and add it to 'app/build.grade':
 
 `...`
 `compile files('libs/gcm.jar')`
