@@ -1,5 +1,6 @@
 This is the standard checklist to follow when a new release of Kontalk Android client is released.
 
+- [ ] Update translations from Transifex
 - [ ] Generate apk for release
 - [ ] Test apk in a fresh virtual environment
 - [ ] Close release milestone
