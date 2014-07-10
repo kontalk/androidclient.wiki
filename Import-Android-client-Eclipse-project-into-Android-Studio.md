@@ -1,3 +1,5 @@
+> **Porting to Gradle/Android Studio is underway in branch `gradle`. Please refer to [[Setup Android Studio project]].**
+
 * in Android Studio select 'Import project'
  * select the directory of your kontalk eclipse project
  * next, select an empty directory where the project is copied into
