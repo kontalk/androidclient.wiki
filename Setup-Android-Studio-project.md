@@ -1,6 +1,6 @@
 We don't handle versioning of IntelliJ metadata, so your setup of Android Studio will be partially manual.
 
-* Clone the repository and checkout the `gradle` branch
+* Clone the repository
 * Run the setup script adding the full path to your Android SDK installation:
 
 ```
