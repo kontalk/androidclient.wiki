@@ -1,3 +1,5 @@
+> Kontalk Android client has been ported to Gradle/Android Studio and it's **no more compatible with Eclipse**. This guide won't apply to the current source code, however it will be kept here for historical reasons and for people using Eclipse.
+
 ## **Setup Eclipse for Kontalk development**
 
 First of all checkout Kontalk Android client from git repository with the following command:
