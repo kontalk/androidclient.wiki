@@ -4,7 +4,9 @@
 
 First of all checkout Kontalk Android client from git repository with the following command:
 
-`git clone https://github.com/kontalk/androidclient.git`
+```
+git clone https://github.com/kontalk/androidclient.git
+```
 
 Open Eclipse and import the project you've just cloned. Go to File -> Import -> Existing project into workspace. As you can see the project contains a few build errors, don't panic, just proceed with this guide.
 
