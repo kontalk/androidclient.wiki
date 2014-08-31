@@ -5,7 +5,6 @@ This is the standard checklist to follow when a new release of Kontalk Android c
 - [ ] Test apk in a fresh virtual environment
 - [ ] Close release milestone
 - [ ] Create release tag for client-common-java and emojicon
-- [ ] Update commit pointers
 - [ ] Create release tag via git
 - [ ] Execute release script (sign and upload to mirrors)
 - [ ] Create release on GitHub
