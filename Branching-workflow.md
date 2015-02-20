@@ -1,7 +1,7 @@
 TODO describe current branching model
 
 * `master` is the all-changing branch
-* features in `feature/[name]`
+* features in `feature/name`
 * releases in `release/major.minor` updated with hotfixes
 * tagged releases
 
