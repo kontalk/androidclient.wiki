@@ -1,18 +1,21 @@
 > Work in progress.
 
-* `master` is the integration branch (i.e. next/develop/whatever)
-* features in `feature/name`
-* releases in `release/major.minor` updated with hotfixes
-* tagged releases
-* `stable` is the latest stable version (NOTE: copy `release/2.2` to `stable` since it's the current stable)
+#### Integration branch: `master`
+This branch is where all other features branch are merged.
+Merge to this branch is allowed only by a project owner or coordinator.
 
-Alpha/Beta releases:
+#### Feature branch: `feature/name`
+Create a branch for anything you want to implement. Later merge to `master` will be authorized by a project owner or coordinator.
 
-* `release` branch is created for the first alpha or beta release (`release/x.x`)
-* tag every release
-* stable commit pointer is moved to latest commit from release branch when releasing stable
-* release branches can be safely deleted when creating a new minor or major release
+#### Release branch: `release/major.minor`
+Created at the beginning of a minor release (even alpha or beta) and might be kept forever for historical reasons. It will advance with `master` for changes that should go into a new release. It will also contain hotfixes.
 
-Other tips:
+#### Stable branch: `stable`
+Latest stable version (that is, released to publishers). It will advance with the latest stable release branch.
 
-* it might be not useful to use `--no-ff` sometimes, e.g. when moving the stable pointer forward.
+#### Tagged releases: `v3.0`
+Every release is tagged using some sort of semantic versioning.
+
+##### Other tips
+
+* It might be not useful to use `--no-ff` sometimes, e.g. when moving the stable pointer forward, but this way you lose information about the user who did the merge
