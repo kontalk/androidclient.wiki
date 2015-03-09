@@ -1,7 +1,7 @@
 > Work in progress.
 
 #### Integration branch: `master`
-This branch is where all other features branch are merged.
+This branch is where all other feature branches are merged.
 Merge to this branch is allowed only by a project owner or coordinator.
 
 #### Feature branch: `feature/name`
