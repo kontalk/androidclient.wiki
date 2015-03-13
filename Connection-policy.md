@@ -1,0 +1,1 @@
+> TODO describe current connection policy on push and non-push scenarios
