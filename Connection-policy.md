@@ -3,7 +3,7 @@
 Kontalk has two modes of operation:
 
 * *Google Play* version
-* *basic* version
+* *Basic* version
 
 ## Google Play version
 
