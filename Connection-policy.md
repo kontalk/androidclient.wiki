@@ -1,3 +1,5 @@
+> This page is under construction.
+
 ## Overview
 
 Kontalk has two modes of operation:
