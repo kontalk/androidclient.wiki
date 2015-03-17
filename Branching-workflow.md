@@ -1,4 +1,4 @@
-> Work in progress.
+> This page is under construction.
 
 #### Integration branch: `master`
 This branch is where all other feature branches are merged.
