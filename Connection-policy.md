@@ -19,7 +19,7 @@ If, for whatever reason, Kontalk fails to connect to the server (it tries 10 tim
 ## Basic version
 
 The basic version it's the one F-Droid users install. It's stripped down of all Google components, so no support for push notifications. It's configured by default to disconnect after some time (*Disconnect when idle* preference) and reconnect automatically after some time (*Reconnect to server* preference).
-This mode of operation might be preferred if the user can wait for incoming messages to arrive, however you can always set *Disconnect when idle* to *never* to never disconnect from the server.
+Use this version if you can bear to wait for timed reconnection to receive incoming messages. Please note that you can always set *Disconnect when idle* to *never* disconnect from the server.
 
 
 ## Other notes
