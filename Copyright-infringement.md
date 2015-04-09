@@ -8,5 +8,6 @@ Here are a few references to this presumably fake company and their announcement
 * https://github.com/borismilanovic/kontalk-app
 * https://github.com/borismilanovic/Kontalk
 * https://www.freelancer.in/jobs/Mobile-Phone/SELLING-APP-BETA-AVAILABLE/
+* https://www.freelancer.in/jobs/Mobile-Phone/SELLING-Instant-Messigng-MOBILE-APP/
 
 **PLEASE REPORT ANY SUSPECT ACTIVITY ABOUT THIS COMPANY/PERSON**
