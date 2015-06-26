@@ -4,7 +4,7 @@ In this wiki you may find some help pages for both users and developers.
 
 ### For users ###
 
-* [[Export personal key to another device]]
+* [[Export personal key to another device]] | [German]([de] Persönlichen Schlüssel zu einem anderen Gerät exportieren)
 * [[Android client permissions]]
 * [[Connection policy]]
 
