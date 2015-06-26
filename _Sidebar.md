@@ -7,3 +7,7 @@
 **[[Connection policy]]**
 
 **[[Contribute|Home#contribute]]**
+
+**[[Development rules]]**
+
+**[XMPP extensions](/kontalk/specs/wiki/XMPP-extensions)**
