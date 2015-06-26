@@ -1,6 +1,6 @@
 ## Kann ich den Berechtigungen vertrauen die Kontalk verlangt? ##
 
-Kontalk ist ein Open Source Project. Deshalb ist der gesamte Quellcode für jeden zu nachzulesen und zu überprüfen. Jede Berechtigung, die wir in der Kontalk Android App verwenden, ist notwendig damit sie korrekt arbeitet. Wenn Sie jedoch der fertigen APK vom [Play Store](https://play.google.com/store/apps/details?id=org.kontalk) nicht wirklich trauen, können sie es auch von [F-Droid](http://f-droid.org/repository/browse/?fdid=org.kontalk) herunterladen: dort wird bescheinigt das die Pakete direkt aus dem Quellcode erstellt werden.
+Kontalk ist ein Open Source Projekt. Deshalb ist der gesamte Quellcode für jeden zu nachzulesen und zu überprüfen. Jede Berechtigung, die wir in der Kontalk Android App verwenden, ist notwendig damit sie korrekt arbeitet. Wenn Sie jedoch der fertigen APK vom [Play Store](https://play.google.com/store/apps/details?id=org.kontalk) nicht wirklich trauen, können sie es auch von [F-Droid](http://f-droid.org/repository/browse/?fdid=org.kontalk) herunterladen: dort wird bescheinigt das die Pakete direkt aus dem Quellcode erstellt werden.
 
 ## Berechtigungen ##
 
@@ -14,7 +14,7 @@ Wird verwendet um als ein Android Authenticator zu fungieren wenn der Kontalkacc
 Wird verwendet für den Anruf-Menüpunkt, um einen direkten Anruf mit dem Freund zu tätigen, mit dem Sie chatten.
 
 ### android.permission.GET_ACCOUNTS ###
-Wird benötigt vom Account Authenticator um die Liste von Kontalkaccounts auf dem Gerät zu bekomnmen (es gibt zwar nur einen Account, es wird aber dennoch beötigt).
+Wird benötigt vom Account Authenticator um die Liste von Kontalkaccounts auf dem Gerät zu bekommen (es gibt zwar nur einen Account, es wird aber dennoch benötigt).
 
 ### android.permission.INTERNET ###
 Internetzugriff (natürlich).
@@ -41,7 +41,7 @@ Wird benötigt um zu prüfen ob das Synchronisieren der Kontakte gerade aktiv is
 Wird verwendet um den Nutzer beim Start über ungelesene Nachrichten zu informieren. 
 
 ### android.permission.USE_CREDENTIALS ###
-Wird benötigt damit der Kontalk Beglaubigungstoeken als Login zum Server benutzt werden kann.
+Wird benötigt damit der Kontalk Beglaubigungstoken als Login zum Server benutzt werden kann.
 
 ### android.permission.VIBRATE ###
 Wird benötigt um die Vibration bei einer Benachrichtigung für ankommende Nachrichten einzuschalten.
