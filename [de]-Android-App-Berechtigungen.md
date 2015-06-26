@@ -44,13 +44,13 @@ Wird verwendet um den Nutzer beim Start über ungelesene Nachrichten zu informie
 Wird benötigt damit der Kontalk Beglaubigungstoeken als Login zum Server benutzt werden kann.
 
 ### android.permission.VIBRATE ###
-Wird benötigt um die Vibration einzuschalten bei einer Benachrichtigung für ankommende Nachrichten.
+Wird benötigt um die Vibration bei einer Benachrichtigung für ankommende Nachrichten einzuschalten.
 
 ### android.permission.WAKE_LOCK ###
 Wird benötigt um das Gerät wach zu halten wenn es mit dem Dienst verbunden ist oder eine aktive Konversation im Gange ist. Beachten Sie das Kontalk niemals das Display angeschalten lässt, sondern nur das Gerät.
 
 ### android.permission.WRITE_CONTACTS ###
-Wird benutzt um Kontalkeinträge für registrierte Freunde in die Android Kontakte zu schreiben,
+Wird benutzt um Kontalkeinträge für registrierte Freunde in die Android Kontakte zu schreiben.
 
 ### android.permission.WRITE_EXTERNAL_STORAGE ###
 Wird benötigt um heruntergeladenen Dateien (z.B.Bilder) zu speichern.
