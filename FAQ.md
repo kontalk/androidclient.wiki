@@ -1,15 +1,6 @@
-**1. How can I use Kontalk on more then one device?**  
-**2. Will you store any personal data on server?**  
+## How can I use Kontalk on more then one device?
+You have to transfer your personal key from your current device to the new one. You may read [[this tutorial|Export-personal-key-to-another-device]].
 
-To be continued...
-
-Your question was not answered?    
-Feel free to write a E-mail to devteam@kontalk.org
-
-***
- 
-**1. How can I use Kontalk on more then one device?**  
-You have to transfer your personal key from your actually registred device to the new one. You find [here step by step Instructions](Export-personal-key-to-another-device).
-
-**2. Will you store any personal data on server?**  
-No, we store never personal data on server. We only use hashes of phonenumbers to find already registred buddys to show in your contactlist.
+## Will you store any personal data on server?
+Your public key is stored on our servers, which is the public part of your key (hence the name). It is used to authenticate you. The only information stored in the public key is the name you choose at registration. You are free to type in anything you like there.  
+Phone numbers are not stored because we use hashes of them throughout the network.
