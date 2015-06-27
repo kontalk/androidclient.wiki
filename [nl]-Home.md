@@ -4,8 +4,8 @@ Op deze wiki kunt u informatie vinden voor zowel gebruikers als ook voor ontwikk
 
 ### Voor Gebruikers ###
 
-* [[[nl] Persoonlijke sleutel naar een ander apparaat exporteren]]
-* [[[nl] Android App rechten]]
+* [[Persoonlijke sleutel naar een ander apparaat exporteren|[nl] Persoonlijke sleutel naar een ander apparaat exporteren]]
+* [[Android App rechten|[nl] Android App rechten]]
 * [[Connection policy]]
 
 ### Ondersteuning ###
