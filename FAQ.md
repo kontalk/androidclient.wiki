@@ -1,5 +1,7 @@
 **1. How can I use Kontalk on more then one device?**  
-**2. Will you store any personal data on server?**
+**2. Will you store any personal data on server?**    
+
+To be continued...
 
 
 ***
