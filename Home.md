@@ -1,3 +1,5 @@
+> This page is also translated into: [[German|[de] Home]], [[Italian|[it] Home]]
+
 This is the official Kontalk client for Android.
 
 In this wiki you may find some help pages for both users and developers.
