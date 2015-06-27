@@ -1,3 +1,5 @@
+> This page is also translated into: [[German|[de] Android App Berechtigungen]], [[Dutch|[nl] Android App permissies]]
+
 ## Should I trust permissions requested by Kontalk? ##
 
 Kontalk is an open source project. As such, source code is available for anyone to read and check. Any permission we request in Kontalk Android client is necessary for it to work correctly.
