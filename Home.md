@@ -1,4 +1,4 @@
-> This page is also translated into: [[German|[de] Home]], [[Italian|[it] Home]]
+> This page is also translated into: [[German|[de] Home]], [[Italian|[it] Home]], [[Dutch|[nl] Home]]
 
 This is the official Kontalk client for Android.
 
