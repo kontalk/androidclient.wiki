@@ -6,8 +6,8 @@ In this wiki you may find some help pages for both users and developers.
 
 ### For users ###
 
-* [[Export personal key to another device]] ([[de|[de] Persönlichen Schlüssel zu einem anderen Gerät exportieren]], [[it|[it] Esportare la chiave personale su un altro dispositivo]])
-* [[Android client permissions]] ([[de|[de] Android App Berechtigungen]])
+* [[Export personal key to another device]]
+* [[Android client permissions]]
 * [[Connection policy]]
 
 ### Contribute ###
