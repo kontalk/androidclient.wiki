@@ -27,43 +27,43 @@ Wordt gebruikt om Kontalk accounts aan Android toe te voegen of te verwijderen.
 Wordt gebruikt om contacten te lezen en te kijken welke contacten Kontalk gebruiken. Enkel hashes van telefoonnummers worden naar de server gestuurd.
 
 ### android.permission.READ_EXTERNAL_STORAGE ###
-Wordt gebruikt om bestanden op de externe opslag te kunnen versturen naar andere gebruikers.
+Wordt gebruikt om media op de externe opslag te kunnen versturen naar andere gebruikers.
 
 ### android.permission.READ_PHONE_STATE ###
-Used in the first registration screen to automatically obtain the device phone number and fill in the registration form.
+Wordt gebruikt in het registratiescherm om het telefoonnummer alvast in te vullen.
 
 ### android.permission.READ_SYNC_SETTINGS ###
-Allows Kontalk to check if contact sync is enabled in system settings.
+Wordt gebruikt om te kijken of contact synchronisatie aan staat.
 
 ### android.permission.READ_SYNC_STATS ###
-Needed for checking if a contact sync is currently active.
+Wordt gebruikt om te kijken of contacten momenteel gesynchroniseerd worden.
 
 ### android.permission.RECEIVE_BOOT_COMPLETED ###
-Used to notify the user on boot about unread messages.
+Wordt gebruikt om de gebruiker op ongelezen berichten te attenderen na het opstarten van het apparaat.
 
 ### android.permission.USE_CREDENTIALS ###
-Needed so the Kontalk authentication token can be used to login to the server.
+Wordt gebruikt om het Kontalk authenticatie token te lezen en mee op de server in te loggen.
 
 ### android.permission.VIBRATE ###
-Needed for enabling vibration when notifying about incoming messages.
+Wordt gebruikt om te vibreren als een nieuw bericht wordt ontvangen.
 
 ### android.permission.WAKE_LOCK ###
-Needed to keep the device on when connected to the service or doing active conversation. Note that Kontalk never keeps the display on, just the device.
+Wordt gebruikt om het apparaat aan te houden zo lang verbonden met de dienst of tijdens actieve gesprekken. Kontalk laat het scherm nooit aan staan, enkel het apparaat.
 
 ### android.permission.WRITE_CONTACTS ###
-Used to write Kontalk entries in Android contacts for registered buddies.
+Wordt gebruikt om het Kontalk adres aan Kontalk contacten van geregistreerde vrienden toe te voegen.
 
 ### android.permission.WRITE_EXTERNAL_STORAGE ###
-Needed for storing downloaded media.
+Wordt gebruikt om ontvangen media op te slaan.
 
 ### android.permission.WRITE_SYNC_SETTINGS ###
-Used during first registration to set the Kontalk account to automatically sync (however the master sync setting is not touched).
+Wordt gebruikt tijdens de registratie om synchronisatie voor het Kontalk account in te schakelen (de hoofd synchronisatieinstelling wordt niet gewijzigd).
 
 ### com.google.android.c2dm.permission.RECEIVE ###
-Needed for the push notifications feature.
+Wordt gebruikt voor push notificaties.
 
 ### org.kontalk.permission.C2D_MESSAGE ###
-Needed for the push notifications feature.
+Wordt gebruikt voor push notificaties.
 
 ### com.android.vending.BILLING ###
-Needed for in-app donation.
+Wordt gebruikt om in de app te kunnen doneren.
