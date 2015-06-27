@@ -1,8 +1,10 @@
 **1. How can I use Kontalk on more then one device?**  
-**2. Will you store any personal data on server?**    
+**2. Will you store any personal data on server?**  
 
 To be continued...
 
+Your question was not answered?    
+Feel free to write a E-mail to devteam@kontalk.org
 
 ***
  
