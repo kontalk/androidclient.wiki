@@ -5,7 +5,7 @@ Op deze wiki kunt u informatie vinden voor zowel gebruikers als ook voor ontwikk
 ### Voor Gebruikers ###
 
 * [[Persoonlijke sleutel naar een ander apparaat exporteren|[nl] Persoonlijke sleutel naar een ander apparaat exporteren]]
-* [[Android App rechten|[nl] Android App rechten]]
+* [[Android App permissies|[nl] Android App permissies]]
 * [[Connection policy]]
 
 ### Ondersteuning ###
