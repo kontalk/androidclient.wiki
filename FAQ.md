@@ -1,5 +1,7 @@
 > This page is under construction.
 
+> This page is also translated into: [[German|[de] FAQ]]
+
 ## How can I use Kontalk on more then one device?
 You have to transfer your personal key from your current device to the new one. You may read [[this tutorial|Export personal key to another device]].
 
