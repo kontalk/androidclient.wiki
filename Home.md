@@ -6,6 +6,7 @@ In this wiki you may find some help pages for both users and developers.
 
 ### For users ###
 
+* [[The personal key]]
 * [[Export personal key to another device]]
 * [[Android client permissions]]
 * [[Connection policy]]
