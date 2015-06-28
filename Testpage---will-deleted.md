@@ -9,3 +9,9 @@ Phone numbers are not stored because we use hashes of them throughout the networ
 
 ## What is the personal key?
 We wrote a [[page explaining just that|The personal key]].
+
+
+## How can I use Kontalk on more then one device?
+You have to transfer your personal key from your current device to the new one. You may read [[this tutorial|Export personal key to another device]].
+
+answer
