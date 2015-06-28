@@ -4,6 +4,7 @@ In diesem Wiki finden Sie sowohl für Benutzer als auch für Entwickler einige H
 
 ### Für Nutzer ###
 
+* [[Der persönliche Schlüssel|[de] Der persönliche Schlüssel]]
 * [[Persönlichen Schlüssel zu einem anderen Gerät exportieren|[de] Persönlichen Schlüssel zu einem anderen Gerät exportieren]]
 * [[Android App Berechtigungen|[de] Android App Berechtigungen]]
 * [[Connection policy]]
