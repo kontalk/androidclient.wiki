@@ -14,7 +14,7 @@ Public key criptography is a relatively new way of doing encryption. It involves
 This way, you don't have to share a secret (e.g. a common password) with your buddies.
 
 ## How does this help mutual identification?
-A personal key is identified by a number, called a **fingerprint**. Because this number is very long, it's converted to hexadecimal base and splitted into blocks to help reading it:
+A personal key is identified by a unique number, called a **fingerprint**. Because this number is very long, it's converted to hexadecimal base and splitted into blocks to help reading it:
 
 **37D0 E678 CDD1 9FB9 B182  B380 4C95 39B4 01F8 229C**
 
