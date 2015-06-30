@@ -14,5 +14,5 @@
 
 ## Contribute ##
 
-* **[[How to contribute|Home#contribute]]**
+* **[[How to contribute|Home#contribute]] ([[de|[de] Home#Unterstützen]])**
 * **[[Development rules]]**
