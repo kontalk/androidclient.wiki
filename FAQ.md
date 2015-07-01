@@ -13,4 +13,4 @@ Phone numbers are not stored because we use hashes of them throughout the networ
 We wrote a [[page explaining just that|The personal key]].
 
 ## Is it possible to change the name I choosed on registration?
-Technically it is, but is not implemented in Kontalk yet. Currently the only way of changing your name is to delete your account (Menu>Settings>Delete your account) and register again. But please remember: every registration generated cost for the network (community) by sending SMS ;-)
+Technically it is, but is not implemented in Kontalk yet. Currently the only way of changing your name is to delete your account (Menu > Settings > Delete your account) and register again. But please remember that every new registration generates cost for the network (community) because of the SMS we must send for verification!
