@@ -14,7 +14,7 @@ Nach Jahrzehnten, in dem Benutzernamen und Kennwörter verwendet wurden um sich 
 Auf diese Weise müssen Sie kein Geheimnis (z.B ein gemeinsames Kennwort) mit Ihren Freunden teilen.
 
 ## Wie hilft das bei der gegenseitigen Identifikation?
-Ein persönlicher Schlüssel wir über eine eindeutige Nummer, genannt **Fingerabdruck**, identifiziert. Weil diese Zahl sehr lang ist, wird sie auf Hexadezimal-Basis umgewandelt und in einzelne Blöcke aufgeteilt, um das Lesen zu vereinfachen:
+Ein persönlicher Schlüssel wird über eine eindeutige Nummer, genannt **Fingerabdruck**, identifiziert. Weil diese Zahl sehr lang ist, wird sie auf Hexadezimal-Basis umgewandelt und in einzelne Blöcke aufgeteilt, um das Lesen zu vereinfachen:
 
 **37D0 E678 CDD1 9FB9 B182  B380 4C95 39B4 01F8 229C**
 
