@@ -8,3 +8,6 @@ Ihr öffentliche Schlüssel wird auf unseren Servern gespeichert. Dieser öffent
 
 ## Was ist der persönliche Schlüssel?
 Wir haben eine [[Seite|[de] Der persönliche Schlüssel]] erstellt in der genau das erklärt wird.
+
+## Ist es möglich den Namen zu ändern, den ich bei der Registrierung ausgewählt habe?
+Technisch ist es möglich. Aber dies ist noch nicht in Kontalk implementiert. Momentan besteht die einzige Möglichkeit den Namen zu ändern darin, den Kontalk Account zu löschen (Menü > Einstellungen > Account löschen) und sich neu zu registrieren. Aber bitte denken Sie daran das jede neue Registrierung Kosten für das Netzwerk (und damit für die Gemeinschaft) erzeugt, da erneut eine Verifikations SMS gesendet werden muss!
