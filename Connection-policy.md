@@ -12,7 +12,7 @@ In this flavor, Kontalk will disconnect from the server after the time configure
 This is the preferred mode of operation because it helps saving battery by not staying always connected to the server.
 Optionally, Kontalk can be configured to never disconnect from the server (set *Disconnect when idle* to *never*). In this case, GCM will not be used.
 
-If, for whatever reason, Kontalk fails to connect to the server (it tries 10 times using exponential backoff), it will stop connecting and set up a timer to try again if a GCM notification was received the last time. This timer can be set through the *Reconnect to server* preference.
+If, for whatever reason, Kontalk fails to connect to the server (it tries 10 times using [exponential backoff](https://en.wikipedia.org/wiki/Exponential_backoff)), it will stop connecting and set up a timer to try again if a GCM notification was received the last time. This timer can be set through the *Reconnect to server* preference.
 
 ## Basic version
 
