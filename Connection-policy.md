@@ -1,3 +1,5 @@
+> This page is also translated into: [[German|[de] Verbindungsregeln]]
+
 ## Overview
 
 Kontalk has two modes of operation:
