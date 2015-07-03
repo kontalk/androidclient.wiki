@@ -9,7 +9,7 @@
 
 ## Internals ##
 
-* **[[Connection policy]]**
+* **[[Connection policy]] ([[de|[de] Verbindungsregeln]])**
 * **[XMPP extensions](/kontalk/specs/wiki/XMPP-extensions)**
 
 ## Contribute ##
