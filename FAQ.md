@@ -1,5 +1,3 @@
-> This page is under construction.
-
 > This page is also translated into: [[German|[de] FAQ]]
 
 ## How can I use Kontalk on more then one device?
