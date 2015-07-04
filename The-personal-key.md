@@ -1,3 +1,5 @@
+> This page is also translated into: [[German|[de]-Der-persönliche-Schlüssel]]
+
 ## What is the personal key?
 Throughout Kontalk you must have read something talking about a *personal key*, fingerprints, identity information and other stuff like that.
 
