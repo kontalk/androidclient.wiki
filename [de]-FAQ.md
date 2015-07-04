@@ -1,5 +1,3 @@
-> Diese Seite befindet sich noch im Aufbau.
-
 ## Wie kann ich Kontalk auf mehreren Geräten benutzen?
 Sie müssen Ihren persönlichen Schlüssel von Ihrem aktuellen Gerät auf das Neue übertragen. Lesen Sie dafür diese [[Schritt-für-Schritt-Anleitung|[de]-Persönlichen-Schlüssel-zu-einem-anderen-Gerät-exportieren]]
 
