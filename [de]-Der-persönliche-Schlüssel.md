@@ -1,5 +1,3 @@
-> Diese Seite befindet sich noch im Aufbau.
-
 ## Was ist der persönliche Schlüssel?
 Überall in Kontalk werden Sie etwas, über einen *persönlichen Schlüssel*, Fingerabdrücke, Identitätsinformation und andere solche Dinge gelesen haben.
 
