@@ -17,3 +17,11 @@ Wenn Sie kein Entwickler sind gibt es dennoch viel zu tun! Beginnen Sie einfach 
 
 ### Technische Dokumentation ###
 Eigene XMPP Erweiterungen welche in Kontalk implementiert sind, werden auf der [XMPP extensions](/kontalk/specs/wiki/XMPP-extensions) Seite beschrieben.
+
+### Kommunikation ###
+Entwickler und Nutzer können über Kontalk diskutieren über:
+
+* IRC: [Freenode #kontalk](irc://chat.freenode.net/kontalk)
+* Google groups (Mailing Liste, es wird kein Googleaccount benötigt):  
+  kontalk-devel@googlegroups.com ([for development and translation discussions](https://groups.google.com/d/forum/kontalk-devel))  
+  kontalk-users@googlegroups.com ([for everything else](https://groups.google.com/d/forum/kontalk-users))  
