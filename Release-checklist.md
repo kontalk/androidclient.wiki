@@ -1,6 +1,7 @@
 This is the standard checklist to follow when a new release of Kontalk Android client is released.
 
-- [ ] Update translations from Weblate
+- [ ] merge master into release branch
+- [ ] Update translations from Weblate and merge back to release branch
 - [ ] Generate apk for release
 - [ ] Test apk in a fresh virtual environment
 - [ ] Close release milestone
