@@ -16,7 +16,7 @@ Eine kurze Einleitung um eine Android Studio Umgebung einzurichten kann [[hier|S
 Wenn Sie kein Entwickler sind gibt es dennoch viel zu tun! Beginnen Sie einfach mit [Übersetzungen](https://translate.kontalk.org/engage/kontalk-androidclient/), Dokumentation (dieses Wiki als Anfang) Und Verbesserungen der [Webseiten](/kontalk/website/).
 
 ### Technische Dokumentation ###
-Eigene XMPP Erweiterungen welche in Kontalk implementiert sind, werden auf der [XMPP extensions](/kontalk/specs/wiki/XMPP-extensions) Seite beschrieben.
+Eigene XMPP Erweiterungen welche in Kontalk implementiert sind, werden auf der [XMPP extensions](/kontalk/specs) Seite beschrieben.
 
 ### Kommunikation ###
 Entwickler und Nutzer können über Kontalk diskutieren über:
