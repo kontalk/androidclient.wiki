@@ -6,6 +6,7 @@
 * **[[The personal key]] ([[de|[de] Der persönliche Schlüssel]])**
 * **[[Export personal key to another device]] ([[de|[de] Persönlichen Schlüssel zu einem anderen Gerät exportieren]], [[it|[it] Esportare la chiave personale su un altro dispositivo]], [[nl|[nl] Persoonlijke sleutel naar een ander apparaat exporteren]])**
 * **[[Android client permissions]] ([[de|[de] Android App Berechtigungen]], [[nl|[nl] Android App permissies]])**
+* **[[Push notification without Google Cloud Messaging]]
 
 ## Internals ##
 
