@@ -10,9 +10,9 @@ Wir haben eine [[Seite|[de] Der persönliche Schlüssel]] erstellt in der genau 
 ## Ich kann unter dem Namen einer offenen Konversation den Onlinestatus sehen. Was genau ist gemeint mit "aktiv", "online".
 Wir benutzen drei verschiedene Anzeigen für den Onlinestatus des Nutzers:
 
-* **aktiv**: Der Nutzer hat die App geöffnet und nutzt sie aktiv oder er/sie wurde gerade verbunden, weil eine Puschnachricht eingetroffen ist.
-* **online**: 30 Sekunden nach verlassen der App oder nachdem der Bildschirm ausgeschaltet wurde, bekommt der Nutzer diesen Status zugeordnet bis die App automatisch die Verbindung trennt
-* **zuletzt gesehen [einige Zeit vergangen]**: Dieser Status wird angezeigt wenn die Verbindung, nach Inaktivität, automatisch getrennt wurde.
+* **aktiv**: Der Nutzer hat die App auf seinem Gerät aktuell geöffnet.
+* **online**: Die App ist gerade mit dem Server verbunden weil z.B eine Push-Nachricht eingetroffen ist. Dies bedeudet nicht unbedingt das Kontalk gerade aktiv genutzt wird.
+* **zuletzt gesehen [einige Zeit vergangen]**: Dieser Status wird angezeigt wenn die Verbindung zum Server automatisch nach einer gewissen Zeit der Inaktivität getrennt wurde.
 
 ## Ist es möglich den Namen zu ändern, den ich bei der Registrierung ausgewählt habe?
 Technisch ist es möglich. Aber dies ist noch nicht in Kontalk implementiert. Momentan besteht die einzige Möglichkeit den Namen zu ändern darin, den Kontalk Account zu löschen (Menü > Einstellungen > Account löschen) und sich neu zu registrieren. Aber bitte denken Sie daran das jede neue Registrierung Kosten für das Netzwerk (und damit für die Gemeinschaft) erzeugt, da erneut eine Verifikations SMS gesendet werden muss!
