@@ -7,7 +7,7 @@ Ihr öffentlicher Schlüssel wird auf unseren Servern gespeichert. Dieser öffen
 ## Was ist der persönliche Schlüssel?
 Wir haben eine [[Seite|[de] Der persönliche Schlüssel]] erstellt in der genau das erklärt wird.
 
-## Ich kann unter dem Namen einer offenen Konversation den Onlinestatus sehen. Was genau ist gemeint mit "aktiv", "online".
+## Ich kann unter dem Namen einer offenen Konversation den Onlinestatus sehen. Was genau ist gemeint mit "aktiv", "online"?
 Wir benutzen drei verschiedene Anzeigen für den Onlinestatus des Nutzers:
 
 * **aktiv**: Der Nutzer hat die App auf seinem Gerät aktuell geöffnet.
