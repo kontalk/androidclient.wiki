@@ -14,7 +14,7 @@ We wrote a [[page explaining just that|The personal key]].
 We use three ways to show a user status:
 
 * **active**: The App is currently in use.
-* **online**: The App is connected to the server. For example because a push notification arrived. After 30 seconds out of the app or after turning the screen off, the users goes into this state until the app disconnects automatically. Online doesn't necessarily mean that Kontalk is used right now. 
+* **online**: The App is connected to the server. For example because a push notification arrived.  Online doesn't necessarily mean that Kontalk is used right now. After 30 seconds out of the app or after turning the screen off, the users goes into this state until the app disconnects automatically. 
 * **seen [some time ago]**: This state is shown when the user disconnects automatically for inactivity.
 
 ## Is it possible to change the name I choosed on registration?
