@@ -12,6 +12,7 @@ Wir benutzen drei verschiedene Anzeigen für den Onlinestatus des Nutzers:
 
 * **aktiv**: Der Nutzer hat die App auf seinem Gerät aktuell geöffnet.
 * **online**: Die App ist gerade mit dem Server verbunden weil z.B eine Push-Nachricht eingetroffen ist. Dies bedeutet nicht unbedingt das Kontalk gerade aktiv genutzt wird.
+30 Sekunden nach dem Schließen der App oder dem Abschalten des Bildschirmes bekommmt der Nutzer diesen Status zugeordnet bis die Verbindung zu Server automatisch getrennt wird.
 * **zuletzt gesehen [einige Zeit vergangen]**: Dieser Status wird angezeigt wenn die Verbindung zum Server automatisch nach einer gewissen Zeit der Inaktivität getrennt wurde.
 
 ## Ist es möglich den Namen zu ändern, den ich bei der Registrierung ausgewählt habe?
