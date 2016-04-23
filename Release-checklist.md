@@ -13,6 +13,7 @@ This is the standard checklist to follow when a new release of Kontalk Android c
 - [ ] Merge release to master and stable
 - [ ] Create release tag via git
 - [ ] Push to origin (CI will publish to Google Play)
+- [ ] Promote to production (Google Play)
 
 ## Release to mirrors
 
