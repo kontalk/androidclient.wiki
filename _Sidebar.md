@@ -1,10 +1,10 @@
-**[[Home]] ([[de|[de] Home]], [[it|[it] Home]], [[nl|[nl] Home]] [[sr|Почетна]])**
+**[[Home]] ([[de|[de] Home]], [[it|[it] Home]], [[nl|[nl] Home]], [[sr|Почетна]])**
 
 ## Help ##
 
 * **[[FAQ]] ([[de|[de] FAQ]])**
 * **[[The personal key]] ([[de|[de] Der persönliche Schlüssel]], [[sr|Лични кључ]])**
-* **[[Export personal key to another device]] ([[de|[de] Persönlichen Schlüssel zu einem anderen Gerät exportieren]], [[it|[it] Esportare la chiave personale su un altro dispositivo]], [[nl|[nl] Persoonlijke sleutel naar een ander apparaat exporteren]])**
+* **[[Export personal key to another device]] ([[de|[de] Persönlichen Schlüssel zu einem anderen Gerät exportieren]], [[it|[it] Esportare la chiave personale su un altro dispositivo]], [[nl|[nl] Persoonlijke sleutel naar een ander apparaat exporteren]], [[sr|Извоз личног кључа на други уређај]])**
 * **[[Android client permissions]] ([[de|[de] Android App Berechtigungen]], [[nl|[nl] Android App permissies]])**
 * **[[Push notification without Google Cloud Messaging]]**
 
@@ -15,5 +15,5 @@
 
 ## Contribute ##
 
-* **[[How to contribute|Home#contribute]] ([[de|[de] Home#Unterstützen]], [[nl|[nl] Home#Ondersteuning]])**
+* **[[How to contribute|Home#contribute]] ([[de|[de] Home#Unterstützen]], [[nl|[nl] Home#Ondersteuning]], [[sr|Почетна#Доприноси]])**
 * **[[Development rules]]**
