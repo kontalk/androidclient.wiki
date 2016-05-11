@@ -1,4 +1,4 @@
-> This page is also translated into: [[German|[de]-Der-persönliche-Schlüssel]]
+> This page is also translated into: [[German|[de]-Der-persönliche-Schlüssel]] [[Serbian|Лични кључ]]
 
 ## What is the personal key?
 Throughout Kontalk you must have read something talking about a *personal key*, fingerprints, identity information and other stuff like that.
