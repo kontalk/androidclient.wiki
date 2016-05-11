@@ -1,4 +1,4 @@
-> This page is also translated into: [[Serbian|Правила програмирања]]
+> This page is also translated into: [[Serbian|Правила развоја]]
 
 ## Commit access ##
 **Please do not ask for commit access.** Direct commit access is allowed only to people actively contributing to the project and taking part in the development. For occasional patches please clone the repository and request a pull &mdash; patches are always welcome.
