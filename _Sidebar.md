@@ -16,4 +16,4 @@
 ## Contribute ##
 
 * **[[How to contribute|Home#contribute]] ([[de|[de] Home#Unterstützen]], [[nl|[nl] Home#Ondersteuning]], [[sr|Почетна#Доприноси]])**
-* **[[Development rules]]**
+* **[[Development rules]] ([[sr|Правила програмирања]])**
