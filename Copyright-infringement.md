@@ -1,4 +1,4 @@
-> This page is also translated into: [[Serbian|Повреда ауторских права]
+> This page is also translated into: [[Serbian|Повреда ауторских права]]
 
 Although the brand "Kontalk" is not registered anywhere, we try to pursuit as legally as possible any misuse of the brand and the project it represents. We rely on common sense and willingness of the people interested to the project to support it in a proper way.
 
