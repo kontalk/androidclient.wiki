@@ -1,4 +1,4 @@
-> This page is also translated into: [[German|[de] Android App Berechtigungen]], [[Dutch|[nl] Android App permissies]], [[Serbian|Дозволе клијента за Андроид]]
+> This page is also translated into: [[German|[de] Android App Berechtigungen]], [[Dutch|[nl] Android App permissies]], [[Serbian|[sr] Дозволе клијента за Андроид]]
 
 ## Should I trust permissions requested by Kontalk? ##
 
