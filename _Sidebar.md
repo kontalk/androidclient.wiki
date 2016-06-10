@@ -10,7 +10,7 @@
 ## Internals ##
 
 * **[[Connection policy]] ([[de|[de] Verbindungsregeln]])**
-* **[[Push notification without Google Cloud Messaging]]**
+* **[[Push notification without Google Cloud Messaging]] ([[sr|[sr] „Push“ обавештења без Гугла]])**
 * **[XMPP extensions](/kontalk/specs/wiki/XMPP-extensions)**
 
 ## Contribute ##
