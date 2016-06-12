@@ -1,4 +1,4 @@
-Es ist möglich Push Nachrichten zu erhalten ohne Google Cloud Messaging/Google Play Dienste installiert zu haben, in dem man  [microG Project](https://microg.org/) nutzt. In [deren wiki](https://github.com/microg/android_packages_apps_GmsCore/wiki) (englisch) ist alles genau erklärt. Ein paar grundlegende Dinge werden aber benötigt:
+Es ist möglich Push Nachrichten zu bekommen ohne Google Cloud Messaging/Google Play Dienste installiert zu haben, in dem man  [microG Project](https://microg.org/) nutzt. In [deren wiki](https://github.com/microg/android_packages_apps_GmsCore/wiki) (englisch) ist alles genau erklärt. Ein paar grundlegende Dinge werden aber benötigt:
 
 * Ein Google-freies Android 4.0+ Gerät mit [signature spoofing patch](https://github.com/microg/android_packages_apps_GmsCore/wiki/Signature-Spoofing)
 * microG Services Core, microG Store (FakeStore release) und optional microG Services Framework Proxy (Wird für ältere Applikationen benötigt): https://microg.org/download.html
