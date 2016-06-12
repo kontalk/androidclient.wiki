@@ -1,4 +1,4 @@
-> This page is also translated into: [[Serbian|[sr] „Push“ обавештења без Гугла]]
+> This page is also translated into: [[German|[de] Push Nachrichten ohne Google Cloud Messaging]], [[Serbian|[sr] „Push“ обавештења без Гугла]]
 
 It is possible to receive push notifications without Google Cloud Messaging/Google Play Services installed, using [microG Project](https://microg.org/). Everything is thoroughly explained on [their wiki](https://github.com/microg/android_packages_apps_GmsCore/wiki), but basically you'll need:
 
