@@ -1,5 +1,3 @@
-> This page is under construction.
-
 You are free to create a new page on the wiki if you think it's necessary, but please check if:
 
 * there is already another page with the information you'd like to contribute
@@ -7,7 +5,23 @@ You are free to create a new page on the wiki if you think it's necessary, but p
 
 In the latter case, you should integrate any already existing page(s) with the information you'd like to contribute.
 
+# General rules for new pages
+
 If you are going to create a new page, please keep the following in mind:
 
 * Primary language is English: a page should first exist in English and **then** translated into other languages
-* Please notify an admin if you are going to include the page in the sidebar
+* Please notify an admin or write to kontalk-devel@googlegroups.com if you are going to include the page in the sidebar
+
+# Translating an existing page
+
+If you'd like to translate an existing wiki page:
+
+* create a new page with the translated title, prefixing it with the language code: [[[it] Esportare la chiave personale su un altro dispositivo]]
+* edit the English page header by putting a link to the translated page:
+```
+> This page is also translated into: [[German|[de] Home]], [[Italian|[it] Home]], [[Dutch|[nl] Home]], [[Serbian|[sr] Почетна]]
+```
+* if the page is linked in the sidebar, add a link to the translation using the language code (see existing Sidebar code for examples)
+
+You can contact anyone of the admins or write to kontalk-devel@googlegroups.com for support.
+Thanks for your contribution!
