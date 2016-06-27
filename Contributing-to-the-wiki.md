@@ -1,3 +1,5 @@
+This wiki is free to edit by anyone on the GitHub community. You can all contribute and improve it! Just use common sense and notify admins or write to the mailing lists if in doubt.
+
 You are free to create a new page on the wiki if you think it's necessary, but please check if:
 
 * there is already another page with the information you'd like to contribute
