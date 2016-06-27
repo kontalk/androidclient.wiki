@@ -5,13 +5,14 @@ You are free to create a new page on the wiki if you think it's necessary, but p
 * there is already another page with the information you'd like to contribute
 * there is already another page talking about a topic that fits the information you want to talk about
 
-In the latter case, you should integrate any already existing page(s) with the information you'd like to contribute.
+In the latter case, you should integrate any existing page(s) with the information you'd like to contribute.
 
 # General rules for new pages
 
 If you are going to create a new page, please keep the following in mind:
 
 * Primary language is English: a page should first exist in English and **then** translated into other languages
+* Decide if the page is for techs or for users. In the latter case, you should use a simple language and avoid too many technical terms and concepts (e.g. use "Personal key" when referring to the personal PGP key pair)
 * Please notify an admin or write to kontalk-devel@googlegroups.com if you are going to include the page in the sidebar
 
 # Translating an existing page
