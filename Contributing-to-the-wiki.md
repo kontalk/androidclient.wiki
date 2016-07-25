@@ -26,5 +26,12 @@ If you'd like to translate an existing wiki page:
 ```
 * if the page is linked in the sidebar, add a link to the translation using the language code (see existing Sidebar code for examples)
 
+For the sake of maintenance, the following pages **should not be translated** and should remain in English only:
+
+* [[Development rules]]
+* [[Contributing to the wiki]] (this page)
+* [[Setup Android Studio project]]
+* In general, any internal or technical wiki page (if in doubt, contact us)
+
 You can contact anyone of the admins or write to kontalk-devel@googlegroups.com for support.
 Thanks for your contribution!
