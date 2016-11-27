@@ -23,7 +23,5 @@ Custom XMPP extensions implemented in Kontalk are described in the [XMPP extensi
 ### Communication ###
 Developers and users can discuss about Kontalk through:
 
+* Forum: https://forum.kontalk.org/
 * IRC: [Freenode #kontalk](irc://chat.freenode.net/kontalk)
-* Google groups (mailing list, no Google account needed):  
-  kontalk-devel@googlegroups.com ([for development and translation discussions](https://groups.google.com/d/forum/kontalk-devel))  
-  kontalk-users@googlegroups.com ([for everything else](https://groups.google.com/d/forum/kontalk-users))  
