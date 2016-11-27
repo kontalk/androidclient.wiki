@@ -21,7 +21,5 @@ Eigene XMPP Erweiterungen welche in Kontalk implementiert sind, werden auf der [
 ### Kommunikation ###
 Entwickler und Nutzer können über Kontalk diskutieren über:
 
+* Forum: https://forum.kontalk.org/
 * IRC: [Freenode #kontalk](irc://chat.freenode.net/kontalk)
-* Google groups (Mailing Liste, es wird kein Googleaccount benötigt):  
-  kontalk-devel@googlegroups.com ([for development and translation discussions](https://groups.google.com/d/forum/kontalk-devel))  
-  kontalk-users@googlegroups.com ([for everything else](https://groups.google.com/d/forum/kontalk-users))  
