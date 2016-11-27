@@ -16,3 +16,9 @@ Se non sei uno sviluppatore, c'è tanto altro da fare! A cominciare dalla [tradu
 
 ### Documentazione tecnica ###
 Le estensioni XMPP custom implementate da Kontalk sono descritte nella pagina [XMPP extensions](/kontalk/specs).
+
+### Comunicazioni ###
+Sviluppatori e utenti possono discutere di Kontalk su questi canali:
+
+* Forum: https://forum.kontalk.org/
+* IRC: [Freenode #kontalk](irc://chat.freenode.net/kontalk)
