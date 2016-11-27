@@ -21,7 +21,5 @@
 ### Комуникација ###
 Програмери и корисници могу дискутовати о Контаку на:
 
+* https://forum.kontalk.org/
 * ИРЦ: [Freenode #kontalk](irc://chat.freenode.net/kontalk)
-* Гуглове групе (е-поштанске листе, није потребан Гугл налог):  
-  kontalk-devel@googlegroups.com ([за дискусије о развоју и превођењу](https://groups.google.com/d/forum/kontalk-devel))  
-  kontalk-users@googlegroups.com ([за све остало](https://groups.google.com/d/forum/kontalk-users))  
