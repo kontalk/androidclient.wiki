@@ -24,4 +24,4 @@ This is the standard checklist to follow when a new release of Kontalk Android c
 
 - [ ] Create release on GitHub
 - [ ] Announce on social networks
-- [ ] Announce on mailing lists
+- [ ] Announce on the forum
