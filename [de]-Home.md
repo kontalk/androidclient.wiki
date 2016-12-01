@@ -7,7 +7,7 @@ In diesem Wiki finden Sie sowohl für Benutzer als auch für Entwickler einige H
 * [[Der persönliche Schlüssel|[de] Der persönliche Schlüssel]]
 * [[Persönlichen Schlüssel zu einem anderen Gerät exportieren|[de] Persönlichen Schlüssel zu einem anderen Gerät exportieren]]
 * [[Android App Berechtigungen|[de] Android App Berechtigungen]]
-* [[Verbindungsregeln|[de] Verbindungsregeln]]
+* [[Connection policy]]
 
 ### Unterstützen ###
 Wenn sie die Entwicklung unterstützen wollen sind Pulls selbstverständlich willkommen. Bitte beachten Sie unsere [[development rules]] und [[branching workflow]].
