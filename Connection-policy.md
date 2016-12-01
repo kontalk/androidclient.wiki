@@ -1,5 +1,5 @@
+> Please do not translate this page yet: it's a work in progress.
 > **NOTE**: this page is mostly about differences in the flavors, therefore it should be renamed and/or reorganized.  
-> This page is also translated into: [[German|[de] Verbindungsregeln]]
 
 ## Overview
 
