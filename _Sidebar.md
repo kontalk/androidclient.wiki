@@ -9,7 +9,7 @@
 
 ## Internals ##
 
-* **[[Connection policy]] ([[de|[de] Verbindungsregeln]])**
+* **[[Connection policy]]**
 * **[[Push notification without Google Cloud Messaging]]**
 * **[XMPP extensions](/kontalk/specs/wiki/XMPP-extensions)**
 
