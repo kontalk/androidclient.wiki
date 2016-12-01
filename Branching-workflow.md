@@ -1,3 +1,5 @@
+> Please do not translate this page.
+
 #### Integration branch: `master`
 This branch is where all other feature branches are merged into.  
 Merge to this branch is allowed only by a project owner or coordinator.
