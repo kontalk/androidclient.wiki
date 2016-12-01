@@ -1,3 +1,5 @@
+> Please do not translate this page.
+
 We don't handle versioning of IntelliJ metadata, so your setup of Android Studio will be partially manual.
 
 * Clone the repository:
