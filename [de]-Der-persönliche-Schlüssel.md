@@ -1,10 +1,10 @@
 ## Was ist der persönliche Schlüssel?
-Überall in Kontalk werden Sie etwas, über einen *persönlichen Schlüssel*, Fingerabdrücke, Identitätsinformation und andere solche Dinge gelesen haben.
+Überall in Kontalk werden Sie etwas über einen *persönlichen Schlüssel*, Fingerabdrücke, Identitätsinformation und andere solche Dinge lesen.
 
-Nach Jahrzehnten, in dem Benutzernamen und Kennwörter verwendet wurden um sich zu identifizieren, sind diese Verfahren nicht mehr zeitgemäß: Angriffsmethoden werden jeden Tag komplizierter, deshalb müssen wir sicherere Verfahren verwenden, um einander zu identifizieren. Da kommt uns **Öffentliche-Schlüssel-Kryptografie** zu Hilfe.
+Nach Jahrzehnten, in dem Benutzernamen und Kennwörter verwendet wurden, um sich zu identifizieren, sind diese Verfahren nicht mehr zeitgemäß: Angriffsmethoden werden jeden Tag komplizierter, deshalb müssen wir sicherere Verfahren verwenden, um einander zu identifizieren. Dabei kommt uns **Öffentliche-Schlüssel-Kryptographie** zu Hilfe.
 
-## Öffentliche-Schlüssel-Kryptografie in einer Nussschale
-Öffentliche-Schlüssel-Kryptografie ist eine relativ neu Art der Kryptografie. Es beinhaltet zwei Schlüssel, einen geheimen (der private Schlüssel, der zu jeder Zeit geheim bleiben muss) und einen öffentlichen (der öffentliche Schlüssel darf bzw. muss verteilt werden).
+## Öffentliche-Schlüssel-Kryptographie in einer Nussschale
+Öffentliche-Schlüssel-Kryptographie ist eine relativ neu Art der Kryptographie. Es beinhaltet zwei Schlüssel, einen geheimen (der private Schlüssel, der zu jeder Zeit geheim bleiben muss) und einen öffentlichen (der öffentliche Schlüssel darf bzw. muss verteilt werden).
 
 **Der öffentliche Schlüssel** wird vom Absender verwendet um Nachrichten an Sie zu **verschlüsseln**.  
 **Der private Schlüssel** wird nur von Ihnen verwendet um diese Nachrichten zu **entschlüsseln**.
