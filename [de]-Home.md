@@ -13,7 +13,7 @@ In diesem Wiki finden Sie sowohl für Benutzer als auch für Entwickler einige H
 Wenn Sie die Entwicklung unterstützen wollen, sind Pulls selbstverständlich willkommen. Bitte beachten Sie unsere [[development rules]] und unseren [[branching workflow]].
 Eine kurze Einleitung um eine Android-Studio-Umgebung einzurichten kann [[hier|Setup-Android-Studio-project]] gefunden werden.
 
-Wenn Sie kein Entwickler sind, gibt es dennoch viel zu tun! Beginnen Sie einfach mit [Übersetzungen](https://translate.kontalk.org/engage/kontalk-androidclient/), Dokumentation ([[dieses Wiki als Anfang|Contributing to the wiki]]) Und Verbesserungen der [Webseiten](/kontalk/website/).
+Wenn Sie kein Entwickler sind, gibt es dennoch viel zu tun! Beginnen Sie einfach mit [Übersetzungen](https://translate.kontalk.org/engage/kontalk-androidclient/), Dokumentation ([[dieses Wiki als Anfang|Contributing to the wiki]]) und Verbesserungen der [Webseiten](/kontalk/website/).
 
 ### Technische Dokumentation ###
 Eigene XMPP Erweiterungen, welche in Kontalk implementiert sind, werden auf der [XMPP extensions](/kontalk/specs) Seite beschrieben.
