@@ -18,6 +18,7 @@ You have do the following steps immediately, because it will only a few minutes 
 ### PC ###
 
 * Open a Terminal (in Windows Enter CMD in the commandline-"right click on the start button"->"execute")
+* Be sure that your phone is unlocked.
 * Enter ``adb logcat -d | grep `adb shell ps | grep org.kontalk | cut -c10-15` >kontalk-log.txt`` in the terminal.
 * Now you will find a file named `kontalk-log.txt` in your home directory.
 
