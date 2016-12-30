@@ -21,4 +21,4 @@ We use three ways to show a user status:
 Technically it is, but is not implemented in Kontalk yet. Currently the only way of changing your name is to delete your account (Menu > Settings > Delete your account) and register again. But please remember that every new registration generates cost for the network (community) because of the SMS we must send for verification!
 
 ## Will Kontalk get Groupchats?
-Yes, we work on this feature. Probably it will released before January 2017 ends. 
+Yes, we are working on this feature. Probably it will be released before the end of January 2017. 
