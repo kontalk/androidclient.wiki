@@ -18,5 +18,5 @@ Wir benutzen drei verschiedene Anzeigen für den Onlinestatus des Nutzers:
 ## Ist es möglich den Namen zu ändern, den ich bei der Registrierung ausgewählt habe?
 Technisch ist es möglich. Aber dies ist noch nicht in Kontalk implementiert. Momentan besteht die einzige Möglichkeit den Namen zu ändern darin, den Kontalk Account zu löschen (Menü > Einstellungen > Account löschen) und sich neu zu registrieren. Aber bitte denken Sie daran das jede neue Registrierung Kosten für das Netzwerk (und damit für die Gemeinschaft) erzeugt, da erneut eine Verifikations SMS gesendet werden muss!
 
-## Wird es Gruppenchats für Kontalk geben?
-Ja, wir arbeiten daran. Diese Funktion wird vorraussichtlich noch vor Ende Januar 2017 veröffentlicht.
+## Wann wird es bei Kontalk Gruppenchats geben?
+Eigentlich gibt es bereits Gruppenchats. Wir sind aktuell in der Beta-Phase! Wenn Sie möchten können Sie es im Google-Play-Beta-Channel oder bei F-Droid als ein Pre-Release herunterladen und ausprobieren.
