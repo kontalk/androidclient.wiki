@@ -1,4 +1,6 @@
-> This page is currently under construction
+> This page is currently under construction.
+
+> Please do not translate this page.
 
 *Creating a logcat (debug log) should not be a big deal for you, but it often greatly help to debug and fix issues.*
 
