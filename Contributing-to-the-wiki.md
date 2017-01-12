@@ -13,7 +13,7 @@ If you are going to create a new page, please keep the following in mind:
 
 * Primary language is English: a page should first exist in English and **then** translated into other languages
 * Decide if the page is for techs or for users. In the latter case, you should use a simple language and avoid too many technical terms and concepts (e.g. use "Personal key" when referring to the personal PGP key pair)
-* Please notify an admin or write to kontalk-devel@googlegroups.com if you are going to include the page in the sidebar
+* Please notify an admin or [post to our forum](https://forum.kontalk.org) if you are going to include the page in the sidebar
 
 # Translating an existing page
 
