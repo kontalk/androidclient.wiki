@@ -33,5 +33,5 @@ For the sake of maintenance, the following pages **should not be translated** an
 * [[Setup Android Studio project]]
 * In general, any internal or technical wiki page (if in doubt, contact us)
 
-You can contact anyone of the admins or write to kontalk-devel@googlegroups.com for support.
+You can contact anyone of the admins or [post to our forum](https://forum.kontalk.org) for support.
 Thanks for your contribution!
