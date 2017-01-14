@@ -22,3 +22,6 @@ Technically it is, but is not implemented in Kontalk yet. Currently the only way
 
 ## When will Kontalk have group chats?
 As a matter of fact, we have and we are currently beta testing it! You can download it from Google Play beta channel or from F-Droid as a pre-release.
+
+## Will messages delivered to offline users?
+Yes. Specifically, our server (but it depends on the server in this case) keeps messages for a maximum time of 7 days. They will be deleted when they expire or when they are delivered.
