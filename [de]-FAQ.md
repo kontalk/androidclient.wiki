@@ -20,3 +20,6 @@ Technisch ist es möglich. Aber dies ist noch nicht in Kontalk implementiert. Mo
 
 ## Wann wird es bei Kontalk Gruppenchats geben?
 Eigentlich gibt es bereits Gruppenchats. Wir sind aktuell in der Beta-Phase! Wenn Sie möchten können Sie es im Google-Play-Beta-Channel oder bei F-Droid als ein Pre-Release herunterladen und ausprobieren.
+
+## Werden Nachrichten an Nutzer ausgeliefert die gerade offline sind?
+Ja, sobald der Empfänger wieder online ist. Speziell unser Server (das liegt aber direkt an unserem Server) hält Nachrichten bis zu 7 Tage vor. Sie werden gelöscht sobald sie erfolgreich zugestellt werden konnten bzw. wenn diese Zeit abgelaufen ist. Je nach dem was zuerst eintritt.
