@@ -20,8 +20,5 @@ We use three ways to show a user status:
 ## Is it possible to change the name I choosed on registration?
 Technically it is, but is not implemented in Kontalk yet. Currently the only way of changing your name is to delete your account (Menu > Settings > Delete your account) and register again. But please remember that every new registration generates cost for the network (community) because of the SMS we must send for verification!
 
-## When will Kontalk have group chats?
-As a matter of fact, we have and we are currently beta testing it! You can download it from Google Play beta channel or from F-Droid as a pre-release.
-
 ## Will messages be delivered to offline users?
 Yes. Specifically, our server (but it depends on the server in this case) keeps messages for a maximum time of 7 days. They will be deleted either when they expire or when they are delivered.
