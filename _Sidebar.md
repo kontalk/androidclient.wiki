@@ -1,4 +1,4 @@
-**[[Home]] ([[de|[de] Home]], [[it|[it] Home]], [[nl|[nl] Home]], [[sr|[sr] Почетна]],[[es|[es] Home]])**
+**[[Home]] ([[de|[de] Home]], [[it|[it] Home]], [[nl|[nl] Home]], [[sr|[sr] Почетна]], [[es|[es] Home]])**
 
 ## Help ##
 
