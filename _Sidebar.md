@@ -15,6 +15,6 @@
 
 ## Contribute ##
 
-* **[[How to contribute|Home#contribute]] ([[de|[de] Home#Unterstützen]], [[nl|[nl] Home#Ondersteuning]], [[sr|[sr] Почетна#Доприноси]], ([[es|[es] Home#Como contribuir]])**
+* **[[How to contribute|Home#contribute]] ([[de|[de] Home#Unterstützen]], [[nl|[nl] Home#Ondersteuning]], [[sr|[sr] Почетна#Доприноси]], [[es|[es] Home#Como contribuir]])**
 * **[[Development rules]]**
 * **[[How to create a system log (logcat)]]**
