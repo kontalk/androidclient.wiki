@@ -1,7 +1,7 @@
 > Esta página también está traducida al: [[German|[de]-Der-persönliche-Schlüssel]], [[Serbian|[sr] Лични кључ]], [[Spanish|[es]-La clave personal]]
 
 ## ¿Cuál es la clave personal?
-A través de Kontalk debes haber leído algo sobre una *clave personal*, huellas dactilares, información de identidad y otras cosas así.
+A través de Kontalk debes haber leído algo sobre una *clave personal*, "fingerprint", información de identidad y otras cosas así.
 
 Después de décadas usando un nombre de usuario y contraseña para identificarnos, estas herramientas han quedado obsoletas: los vectores de ataque se vuelven cada día más complejos, por lo que debemos utilizar formas más seguras para identificarnos unos a otros. **La criptografía de clave pública** nos ayuda.
 
