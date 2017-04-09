@@ -24,4 +24,4 @@ Technically it is, but is not implemented in Kontalk yet. Currently the only way
 Yes. Specifically, our server (but it depends on the server in this case) keeps messages for a maximum time of 7 days. They will be deleted either when they expire or when they are delivered.
 
 ## Is it possible to use a pre-existing XMPP/Jabber account of the form username@jabberservice.com with Kontalk clients?
-No. You always have to register a valid phone number to use Kontalk clients. But you can use more then one device with the same number. How do, yo can find [here...](https://github.com/kontalk/androidclient/wiki/Export-personal-key-to-another-device)
+No. You always have to register a valid phone number to use Kontalk clients. See also the [discussion in our forum.](https://forum.kontalk.org/t/why-phone-numbers-only/189)
