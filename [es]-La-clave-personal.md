@@ -1,5 +1,3 @@
-> Esta página también está traducida al: [[German|[de]-Der-persönliche-Schlüssel]], [[Serbian|[sr] Лични кључ]], [[Spanish|[es]-La clave personal]]
-
 ## ¿Cuál es la clave personal?
 A través de Kontalk debes haber leído algo sobre una *clave personal*, "fingerprint", información de identidad y otras cosas así.
 
