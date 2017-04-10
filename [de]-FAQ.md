@@ -20,3 +20,6 @@ Technisch ist es möglich. Aber dies ist noch nicht in Kontalk implementiert. Mo
 
 ## Werden Nachrichten an Nutzer ausgeliefert die gerade offline sind?
 Ja, sobald der Empfänger wieder online ist. Speziell unser Server (das liegt aber direkt an unserem Server) hält Nachrichten bis zu 7 Tage vor. Sie werden gelöscht sobald sie erfolgreich zugestellt werden konnten bzw. wenn diese Zeit abgelaufen ist. Je nach dem was zuerst eintritt.
+
+## Ist es möglich einen bereits existierenden XMPP/Jabber Account in der Art: username@jabberservice.com mit Kontalk Clients zu benutzen?
+Nein. Sie müssen immer eine gültige Telefonnummer registrieren um die Kontalk Clients zu benutzen. Lesen Sie hierzu auch die [Diskussion in unserem Forum](https://forum.kontalk.org/t/why-phone-numbers-only/189) (englisch).
