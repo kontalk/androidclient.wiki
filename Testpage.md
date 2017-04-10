@@ -1,4 +1,4 @@
-* **[[How to contribute|Home#contribute]] ([[de|[de] Testpage#Ist es möglich einen bereits existierenden XMPP/Jabber Account in der Art: username@jabberservice.com mit Kontalk Clients zu benutzen?]], [[nl|[nl] Home#Ondersteuning]], [[sr|[sr] Почетна#Доприноси]], [[es|[es] Home#Como contribuir]])**
+* **[[How to contribute|Home#contribute]] ([[Testlink|Testpage#Ist es möglich einen bereits existierenden XMPP/Jabber Account in der Art: username@jabberservice.com mit Kontalk Clients zu benutzen?]], [[nl|[nl] Home#Ondersteuning]], [[sr|[sr] Почетна#Доприноси]], [[es|[es] Home#Como contribuir]])**
 
 
 ## Wie kann ich Kontalk auf mehreren Geräten benutzen?
