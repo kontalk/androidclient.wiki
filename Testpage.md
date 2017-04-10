@@ -1,4 +1,4 @@
-* [Werden Nachrichten an Nutzer ausgeliefert die gerade offline sind?](https://github.com/kontalk/androidclient/wiki/Testpage/_edit#werden-nachrichten-an-nutzer-ausgeliefert-die-gerade-offline-sind) 
+* [Werden Nachrichten an Nutzer ausgeliefert die gerade offline sind?](https://github.com/kontalk/androidclient/wiki/Testpage#werden-nachrichten-an-nutzer-ausgeliefert-die-gerade-offline-sind) 
 
 ## Wie kann ich Kontalk auf mehreren Geräten benutzen?
 Sie müssen Ihren persönlichen Schlüssel von Ihrem aktuellen Gerät auf das Neue übertragen. Lesen Sie dafür diese [[Schritt-für-Schritt-Anleitung|[de]-Persönlichen-Schlüssel-zu-einem-anderen-Gerät-exportieren]]
