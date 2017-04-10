@@ -1,5 +1,3 @@
-> Esta página también está traducida en: [[German|[de] Home]], [[Italian|[it] Home]], [[Dutch|[nl] Home]], [[Serbian|[sr] Почетна]], [[Spanish|[es] Home]]
-
 Este es el cliente oficial de Kontalk para Android.
 
 En este wiki puede encontrar algunas páginas de ayuda para usuarios y desarrolladores.
