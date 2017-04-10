@@ -1,5 +1,3 @@
-> Esta página también está traducida al: [[German|[de] Persönlichen Schlüssel zu einem anderen Gerät exportieren]], [[Italian|[it] Esportare la chiave personale su un altro dispositivo]], [[Dutch|[nl] Persoonlijke sleutel naar een ander apparaat exporteren]], [[Serbian|[sr] Извоз личног кључа на други уређај]], [[Spanish|[es] Exportar la clave personal a otro dispositivo]]
-
 Kontalk soporta una clave personal que se utilizará en un momento dado. Si se registra desde otro dispositivo con el mismo número de teléfono, Kontalk utilizará una nueva clave, por lo tanto, la antigua no será válida.
 
 Para superar este problema, debes exportar la clave del dispositivo antiguo y copiarla en el nuevo.
