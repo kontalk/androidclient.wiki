@@ -17,7 +17,7 @@ We use three ways to show a user status:
 * **online**: The App is connected to the server. For example because a push notification arrived.  Online doesn't necessarily mean that Kontalk is used right now. After 30 seconds out of the app or after turning the screen off, the users goes into this state until the app disconnects automatically. 
 * **seen [some time ago]**: This state is shown when the user disconnects automatically for inactivity.
 
-## Is it possible to change the name I choosed on registration?
+## Is it possible to change the name I chose on registration?
 Technically it is, but is not implemented in Kontalk yet. Currently the only way of changing your name is to delete your account (Menu > Settings > Delete your account) and register again. But please remember that every new registration generates cost for the network (community) because of the SMS we must send for verification!
 
 ## Will messages be delivered to offline users?
