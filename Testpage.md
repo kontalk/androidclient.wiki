@@ -1,9 +1,9 @@
 > This page is also translated into: [[German|[de] FAQ]], [[Serbian|[sr] ЧПП]]
 
-* [How can I use Kontalk on more then one device?](https://github.com/kontalk/androidclient/wiki/Testpage#how-can-i-use-kontalk-on-more-then-one-device)
-* [Will you store any personal data on server?](https://github.com/kontalk/androidclient/wiki/Testpage#will-you-store-any-personal-data-on-server)
-* [What is the personal key?](https://github.com/kontalk/androidclient/wiki/Testpage#what-is-the-personal-key)
-* [Is it possible to change the name I choosed on registration?](https://github.com/kontalk/androidclient/wiki/Testpage#is-it-possible-to-change-the-name-i-choosed-on-registration)
+* [How can I use Kontalk on more then one device?](#how-can-i-use-kontalk-on-more-then-one-device)
+* [Will you store any personal data on server?](#will-you-store-any-personal-data-on-server)
+* [What is the personal key?](#what-is-the-personal-key)
+* [Is it possible to change the name I chose on registration?](#is-it-possible-to-change-the-name-i-choosed-on-registration)
 
 ## How can I use Kontalk on more then one device?
 You have to transfer your personal key from your current device to the new one. You may read [[this tutorial|Export personal key to another device]].
@@ -22,7 +22,7 @@ We use three ways to show a user status:
 * **online**: The App is connected to the server. For example because a push notification arrived.  Online doesn't necessarily mean that Kontalk is used right now. After 30 seconds out of the app or after turning the screen off, the users goes into this state until the app disconnects automatically. 
 * **seen [some time ago]**: This state is shown when the user disconnects automatically for inactivity.
 
-## Is it possible to change the name I choosed on registration?
+## Is it possible to change the name I chose on registration?
 Technically it is, but is not implemented in Kontalk yet. Currently the only way of changing your name is to delete your account (Menu > Settings > Delete your account) and register again. But please remember that every new registration generates cost for the network (community) because of the SMS we must send for verification!
 
 ## Will messages be delivered to offline users?
