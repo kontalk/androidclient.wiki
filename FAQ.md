@@ -1,5 +1,13 @@
 > This page is also translated into: [[German|[de] FAQ]], [[Serbian|[sr] ЧПП]]
 
+* [How can I use Kontalk on more then one device?](#how-can-i-use-kontalk-on-more-then-one-device)
+* [Will you store any personal data on server?](#will-you-store-any-personal-data-on-server)
+* [What is the personal key?](#what-is-the-personal-key)
+* [I can see an online status under the name of an open conversation, "active", "online"... what do they mean?](#i-can-see-an-online-status-under-the-name-of-an-open-conversation-active-online-what-do-they-mean)
+* [Is it possible to change the name I chose on registration?](#is-it-possible-to-change-the-name-i-chose-on-registration)
+* [Will messages be delivered to offline users?](#will-messages-be-delivered-to-offline-users)
+* [Is it possible to use a pre-existing XMPP/Jabber account of the form username@jabberservice.com with Kontalk clients?](#is-it-possible-to-use-a-pre-existing-xmppjabber-account-of-the-form-usernamejabberservicecom-with-kontalk-clients)
+
 ## How can I use Kontalk on more then one device?
 You have to transfer your personal key from your current device to the new one. You may read [[this tutorial|Export personal key to another device]].
 
