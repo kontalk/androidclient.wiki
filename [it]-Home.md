@@ -12,7 +12,7 @@ In questa wiki puoi trovare alcune pagine di aiuto sia per utenti che per svilup
 Se vuoi contribuire allo sviluppo, le pull request sono accettate. Accertati di seguire le nostre [[regole dello sviluppo|development rules]] e il nostro [[branching workflow]].  
 Un breve tutorial per impostare un ambiente basato su Android Studio è disponibile a [[questa pagina|Setup-Android-Studio-project]].
 
-Se non sei uno sviluppatore, c'è tanto altro da fare! A cominciare dalla [traduzione](https://translate.kontalk.org/engage/kontalk-androidclient/), documentazione ([[questa wiki per esempio|Contributing to the wiki]]) e miglioramenti ai [siti web](/kontalk/website/).
+Se non sei uno sviluppatore, c'è tanto altro da fare! A cominciare dalla [traduzione](https://translate.kontalk.org/projects/kontalk-androidclient/), documentazione ([[questa wiki per esempio|Contributing to the wiki]]) e miglioramenti ai [siti web](/kontalk/website/).
 
 ### Documentazione tecnica ###
 Le estensioni XMPP custom implementate da Kontalk sono descritte nella pagina [XMPP extensions](/kontalk/specs).
