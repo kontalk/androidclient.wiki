@@ -1,3 +1,11 @@
+* [Wie kann ich Kontalk auf mehreren Geräten benutzen?](#wie-kann-ich-kontalk-auf-mehreren-ger%C3%A4ten-benutzen)
+* [Speichern Sie persönliche Daten auf Ihrem Server?](#speichern-sie-pers%C3%B6nliche-daten-auf-ihrem-server)
+* [Was ist der persönliche Schlüssel?](#was-ist-der-pers%C3%B6nliche-schl%C3%BCssel)
+* [Ich kann unter dem Namen einer offenen Konversation den Onlinestatus sehen. Was genau ist gemeint mit "aktiv", "online"?](#ich-kann-unter-dem-namen-einer-offenen-konversation-den-onlinestatus-sehen-was-genau-ist-gemeint-mit-aktiv-online)
+* [Ist es möglich den Namen zu ändern, den ich bei der Registrierung ausgewählt habe?](#ist-es-m%C3%B6glich-den-namen-zu-%C3%A4ndern-den-ich-bei-der-registrierung-ausgew%C3%A4hlt-habe)
+* [Werden Nachrichten an Nutzer ausgeliefert die gerade offline sind?](#werden-nachrichten-an-nutzer-ausgeliefert-die-gerade-offline-sind)
+* [Ist es möglich einen bereits existierenden XMPP/Jabber Account in der Art: username@jabberservice.com mit Kontalk Clients zu benutzen?](#ist-es-m%C3%B6glich-einen-bereits-existierenden-xmppjabber-account-in-der-art-usernamejabberservicecom-mit-kontalk-clients-zu-benutzen)
+
 ## Wie kann ich Kontalk auf mehreren Geräten benutzen?
 Sie müssen Ihren persönlichen Schlüssel von Ihrem aktuellen Gerät auf das Neue übertragen. Lesen Sie dafür diese [[Schritt-für-Schritt-Anleitung|[de]-Persönlichen-Schlüssel-zu-einem-anderen-Gerät-exportieren]]
 
