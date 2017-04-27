@@ -7,6 +7,7 @@
 * [Is it possible to change the name I chose on registration?](#is-it-possible-to-change-the-name-i-chose-on-registration)
 * [Will messages be delivered to offline users?](#will-messages-be-delivered-to-offline-users)
 * [Is it possible to use a pre-existing XMPP/Jabber account of the form username@jabberservice.com with Kontalk clients?](#is-it-possible-to-use-a-pre-existing-xmppjabber-account-of-the-form-usernamejabberservicecom-with-kontalk-clients)
+* [Can I chat with plain XMPP/Jabber contacts?](#can-i-chat-with-plain-xmppjabber-contacts)
 
 ## How can I use Kontalk on more then one device?
 You have to transfer your personal key from your current device to the new one. You may read [[this tutorial|Export personal key to another device]].
@@ -33,3 +34,6 @@ Yes. Specifically, our server (but it depends on the server in this case) keeps 
 
 ## Is it possible to use a pre-existing XMPP/Jabber account of the form username@jabberservice.com with Kontalk clients?
 No. You always have to register a valid phone number to use Kontalk clients. See also the [discussion in our forum.](https://forum.kontalk.org/t/why-phone-numbers-only/189)
+
+## Can I chat with plain XMPP/Jabber contacts?
+Yes. You can add any XMPP contacts to the desktop client just by entering their JID and start chatting right away. After synchronizing the contact list these contacts will also be available in the Android app.
