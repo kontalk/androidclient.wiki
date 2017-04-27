@@ -5,6 +5,7 @@
 * [Ist es möglich den Namen zu ändern, den ich bei der Registrierung ausgewählt habe?](#ist-es-m%C3%B6glich-den-namen-zu-%C3%A4ndern-den-ich-bei-der-registrierung-ausgew%C3%A4hlt-habe)
 * [Werden Nachrichten an Nutzer ausgeliefert die gerade offline sind?](#werden-nachrichten-an-nutzer-ausgeliefert-die-gerade-offline-sind)
 * [Ist es möglich einen bereits existierenden XMPP/Jabber Account in der Art: username@jabberservice.com mit Kontalk Clients zu benutzen?](#ist-es-m%C3%B6glich-einen-bereits-existierenden-xmppjabber-account-in-der-art-usernamejabberservicecom-mit-kontalk-clients-zu-benutzen)
+* [Kann ich mit normalen XMPP/Jabber Kontakten chatten?](#kann-ich-mit-normalen-xmppjabber-kontakten-chatten)
 
 ## Wie kann ich Kontalk auf mehreren Geräten benutzen?
 Sie müssen Ihren persönlichen Schlüssel von Ihrem aktuellen Gerät auf das Neue übertragen. Lesen Sie dafür diese [[Schritt-für-Schritt-Anleitung|[de]-Persönlichen-Schlüssel-zu-einem-anderen-Gerät-exportieren]]
@@ -31,3 +32,6 @@ Ja, sobald der Empfänger wieder online ist. Speziell unser Server (das liegt ab
 
 ## Ist es möglich einen bereits existierenden XMPP/Jabber Account in der Art: username@jabberservice.com mit Kontalk Clients zu benutzen?
 Nein. Sie müssen immer eine gültige Telefonnummer registrieren um die Kontalk Clients zu benutzen. Lesen Sie hierzu auch die [Diskussion in unserem Forum](https://forum.kontalk.org/t/why-phone-numbers-only/189) (englisch).
+
+## Kann ich mit normalen XMPP/Jabber Kontakten chatten?
+Ja. Sie können jeden XMPP Kontakt im [Desktopclient](https://github.com/kontalk/desktopclient-java/releases) hinzufügen indem Sie einfach die JID als neuen Kontakt hinzufügen. Danach können Sie sofort mit dem Chat beginnen. Nach der Synchronisation der Kontaktliste wird dieser Kontakt auch im Desktopclient verfügbar sein.
