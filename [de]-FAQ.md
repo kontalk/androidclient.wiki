@@ -34,4 +34,4 @@ Ja, sobald der Empfänger wieder online ist. Speziell unser Server (das liegt ab
 Nein. Sie müssen immer eine gültige Telefonnummer registrieren um die Kontalk Clients zu benutzen. Lesen Sie hierzu auch die [Diskussion in unserem Forum](https://forum.kontalk.org/t/why-phone-numbers-only/189) (englisch).
 
 ## Kann ich mit normalen XMPP/Jabber Kontakten chatten?
-Ja. Sie können jeden XMPP Kontakt im [Desktopclient](https://github.com/kontalk/desktopclient-java/releases) hinzufügen indem Sie einfach die JID als neuen Kontakt hinzufügen. Danach können Sie sofort mit dem Chat beginnen. Nach der Synchronisation der Kontaktliste wird dieser Kontakt auch im Desktopclient verfügbar sein.
+Ja. Sie können jeden XMPP Kontakt im [Desktopclient](https://github.com/kontalk/desktopclient-java/releases) hinzufügen indem Sie einfach die JID als neuen Kontakt hinzufügen. Danach können Sie sofort mit dem Chat beginnen. Nach der Synchronisation der Kontaktliste wird dieser Kontakt auch im Androidclient verfügbar sein.
