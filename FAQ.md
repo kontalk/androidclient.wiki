@@ -36,4 +36,4 @@ Yes. Specifically, our server (but it depends on the server in this case) keeps 
 No. You always have to register a valid phone number to use Kontalk clients. See also the [discussion in our forum.](https://forum.kontalk.org/t/why-phone-numbers-only/189)
 
 ## Can I chat with plain XMPP/Jabber contacts?
-Yes. You can add any XMPP contacts to the desktop client just by entering their JID and start chatting right away. After synchronizing the contact list these contacts will also be available in the Android app.
+Yes. You can add any XMPP contacts to the [desktop client](https://github.com/kontalk/desktopclient-java/releases) just by entering their JID and start chatting right away. After synchronizing the contact list these contacts will also be available in the Android app.
