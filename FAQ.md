@@ -16,6 +16,8 @@ You have to transfer your personal key from your current device to the new one. 
 Your public key is stored on our servers, which is the public part of your key (hence the name). It is used to authenticate you and encrypt messages to you. The only information stored in the public key is the name you choose at registration. You are free to type in anything you like there.
 Additionally your contact list is saved on server-side.
 
+Your [[hashed|https://en.wikipedia.org/wiki/Cryptographic_hash_function]] phone number is your Kontalk ID and publicly visible throughout the network.
+
 ## What is the personal key?
 We wrote a [[page explaining just that|The personal key]].
 
