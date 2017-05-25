@@ -11,7 +11,10 @@
 Sie müssen Ihren persönlichen Schlüssel von Ihrem aktuellen Gerät auf das Neue übertragen. Lesen Sie dafür diese [[Schritt-für-Schritt-Anleitung|[de]-Persönlichen-Schlüssel-zu-einem-anderen-Gerät-exportieren]]
 
 ## Speichern Sie persönliche Daten auf Ihrem Server?
-Ihr öffentlicher Schlüssel wird auf unseren Servern gespeichert. Dieser öffentliche Teil Ihres persönlichen Schlüssels wird verwendet um Sie zu identifizieren und Nachrichten, welche an sie gesendet werden, zu verschlüsseln. Die einzige Information welche im öffentlichen Schlüssel gespeichert wird, ist der Namen den Sie bei der Registrierung angegeben haben. Sie können dort angeben was Sie wollen. Telefonnummern werden nicht gespeichert, da wir im gesamten Netzwerk ausschließlich Hashes davon verwenden.
+Ihr öffentlicher Schlüssel wird auf unseren Servern gespeichert. Dieser öffentliche Teil Ihres persönlichen Schlüssels wird verwendet um Sie zu identifizieren und Nachrichten, welche an sie gesendet werden, zu verschlüsseln. Die einzige Information welche im öffentlichen Schlüssel gespeichert wird, ist der Namen den Sie bei der Registrierung angegeben haben. Sie können dort angeben was Sie wollen.
+
+Der [[Hash|https://de.wikipedia.org/wiki/Kryptologische_Hashfunktion]] Ihrer Telefonnummer ist Ihre Kontalk ID. Diese ist überall im Kontalknetzwerk sichtbar.
+
 
 ## Was ist der persönliche Schlüssel?
 Wir haben eine [[Seite|[de] Der persönliche Schlüssel]] erstellt in der genau das erklärt wird.
