@@ -24,7 +24,7 @@ Escribimos [[una página explicandolo|La clave personal]].
 Utilizamos tres formas de mostrar un estado de usuario:
 
 * **activo**: La aplicación está actualmente en uso.
-* **en línea**: La aplicación está conectada al servidor. Por ejemplo, porque llegó una notificación push. Online no significa necesariamente que Kontalk se esté utilizando en este momento. Después de 30 segundos de usar la aplicación o después de apagar la pantalla, los usuarios entran en este estado hasta que la aplicación se desconecta automáticamente.
+* **en línea**: La aplicación está conectada al servidor. Por ejemplo, porque llegó una notificación push. * **en línea** no significa necesariamente que Kontalk se esté utilizando en este momento. Después de 30 segundos de usar la aplicación o después de apagar la pantalla, los usuarios entran en este estado hasta que la aplicación se desconecta automáticamente.
 * **visto [hace tiempo]**: Este estado se muestra cuando el usuario se desconecta automáticamente por inactividad.
 
 ## ¿Es posible cambiar el nombre que elegí en el registro?
