@@ -16,9 +16,9 @@ Usted tiene que transferir su llave personal de su dispositivo actual al nuevo. 
 Su clave pública se almacena en nuestros servidores, que es la parte pública de su clave (de ahí el nombre). Se utiliza para autenticar y cifrar sus mensajes. La única información almacenada en la clave pública es el nombre que elija en el registro. Usted puede poner el nombre que mas le guste ahí.
 Además, la lista de contactos se guarda del lado del servidor.
 
-Su [[hashed|https://en.wikipedia.org/wiki/Cryptographic_hash_function]] número de teléfono es su ID de Kontalk y visible públicamente en toda la red.
+Su número de teléfono [[hashed|https://en.wikipedia.org/wiki/Cryptographic_hash_function]] es su ID de Kontalk y visible públicamente en toda la red.
 ## ¿Cuál es la clave personal?
-We wrote a [[page explaining just that|The personal key]].
+Escribimos [[una página explicandolo|La clave personal]].
 
 ## Puedo ver un estado en la línea bajo el nombre de una conversación abierta, "activo", "en línea" ... ¿qué significan?
 We use three ways to show a user status:
