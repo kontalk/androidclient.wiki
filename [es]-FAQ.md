@@ -21,11 +21,11 @@ Su número de teléfono [[hashed|https://en.wikipedia.org/wiki/Cryptographic_has
 Escribimos [[una página explicandolo|La clave personal]].
 
 ## Puedo ver un estado en la línea bajo el nombre de una conversación abierta, "activo", "en línea" ... ¿qué significan?
-We use three ways to show a user status:
+Utilizamos tres formas de mostrar un estado de usuario:
 
-* **active**: The App is currently in use.
-* **online**: The App is connected to the server. For example because a push notification arrived.  Online doesn't necessarily mean that Kontalk is used right now. After 30 seconds out of the app or after turning the screen off, the users goes into this state until the app disconnects automatically. 
-* **seen [some time ago]**: This state is shown when the user disconnects automatically for inactivity.
+* **activo**: La aplicación está actualmente en uso.
+* **en línea**: La aplicación está conectada al servidor. Por ejemplo, porque llegó una notificación push. Online no significa necesariamente que Kontalk se esté utilizando en este momento. Después de 30 segundos de usar la aplicación o después de apagar la pantalla, los usuarios entran en este estado hasta que la aplicación se desconecta automáticamente.
+* **visto [hace tiempo]**: Este estado se muestra cuando el usuario se desconecta automáticamente por inactividad.
 
 ## ¿Es posible cambiar el nombre que elegí en el registro?
 Technically it is, but is not implemented in Kontalk yet. Currently the only way of changing your name is to delete your account (Menu > Settings > Delete your account) and register again. But please remember that every new registration generates cost for the network (community) because of the SMS we must send for verification!
