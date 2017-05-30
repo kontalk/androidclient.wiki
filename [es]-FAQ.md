@@ -1,4 +1,4 @@
-> Esta página también está traducida al: [[German|[de] FAQ]], [[Serbian|[sr] ЧПП]] [[Spanish|[es] FAQ]]
+> Esta página también está traducida al: [[German|[de] FAQ]], [[Serbian|[sr] ЧПП]], [[Spanish|[es] FAQ]]
 
 * [¿Cómo puedo usar Kontalk en más de un dispositivo?](#how-can-i-use-kontalk-on-more-then-one-device)
 * [¿Se almacenarán los datos personales en el servidor?](#will-you-store-any-personal-data-on-server)
