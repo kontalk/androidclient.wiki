@@ -10,7 +10,7 @@
 * [¿Puedo chatear con los contactos normales de XMPP/Jabber?](#can-i-chat-with-plain-xmppjabber-contacts)
 
 ## ¿Cómo puedo usar Kontalk en más de un dispositivo?
-You have to transfer your personal key from your current device to the new one. You may read [[this tutorial|Export personal key to another device]].
+Usted tiene que transferir su llave personal de su dispositivo actual al nuevo. Más información en [[this tutorial|Export personal key to another device]].
 
 ## ¿Se almacenarán los datos personales en el servidor?
 Your public key is stored on our servers, which is the public part of your key (hence the name). It is used to authenticate you and encrypt messages to you. The only information stored in the public key is the name you choose at registration. You are free to type in anything you like there.
