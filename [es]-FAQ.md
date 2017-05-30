@@ -24,17 +24,17 @@ Escribimos [[una página explicandolo|La clave personal]].
 Utilizamos tres formas de mostrar un estado de usuario:
 
 * **activo**: La aplicación está actualmente en uso.
-* **en línea**: La aplicación está conectada al servidor. Por ejemplo, porque llegó una notificación push. * **en línea** no significa necesariamente que Kontalk se esté utilizando en este momento. Después de 30 segundos de usar la aplicación o después de apagar la pantalla, los usuarios entran en este estado hasta que la aplicación se desconecta automáticamente.
+* **en línea**: La aplicación está conectada al servidor. Por ejemplo, porque llegó una notificación push.  **en línea** no significa necesariamente que Kontalk se esté utilizando en este momento. Después de 30 segundos de usar la aplicación o después de apagar la pantalla, los usuarios entran en este estado hasta que la aplicación se desconecta automáticamente.
 * **visto [hace tiempo]**: Este estado se muestra cuando el usuario se desconecta automáticamente por inactividad.
 
 ## ¿Es posible cambiar el nombre que elegí en el registro?
-Technically it is, but is not implemented in Kontalk yet. Currently the only way of changing your name is to delete your account (Menu > Settings > Delete your account) and register again. But please remember that every new registration generates cost for the network (community) because of the SMS we must send for verification!
+Técnicamente lo es, pero aún no se ha implementado en Kontalk. Actualmente, la única forma de cambiar su nombre es eliminar su cuenta (Menu > Ajustes > Eliminar su cuenta) y  registrarse nuevamente. Pero recuerde que ¡cada nuevo registro genera un costo para la red (comunidad) debido a los SMS que debemos enviar para verificación!
 
 ## ¿Se entregarán mensajes a usuarios fuera de línea?
-Yes. Specifically, our server (but it depends on the server in this case) keeps messages for a maximum time of 7 days. They will be deleted either when they expire or when they are delivered.
+Sí. Específicamente, nuestro servidor (ésto depende del servidor en este caso) mantiene mensajes durante un tiempo máximo de 7 días. Se borrarán cuando expiren o cuando se entreguen.
 
 ## ¿Es posible usar una cuenta XMPP/jabber preexistente de la forma username@jabberservice.com con los clientes de Kontalk?
-No. You always have to register a valid phone number to use Kontalk clients. See also the [discussion in our forum.](https://forum.kontalk.org/t/why-phone-numbers-only/189)
+No. Siempre tiene que registrar un número de teléfono válido para usar los clientes de Kontalk. Véase también en el [hilo de nuestro foro.](https://forum.kontalk.org/t/why-phone-numbers-only/189)
 
 ## ¿Puedo chatear con los contactos normales de XMPP/Jabber?
-Yes. You can add any XMPP contacts to the [desktop client](https://github.com/kontalk/desktopclient-java/releases) just by entering their JID and start chatting right away. After synchronizing the contact list these contacts will also be available in the Android app.
+Sí. Puede agregar cualquier contacto XMPP desde [cliente de escritorio] (https://github.com/kontalk/desktopclient-java/releases) simplemente ingresando su JID y comenzando a chatear inmediatamente. Después de sincronizar la lista de contactos, éstos también estarán disponibles en la aplicación para Android.
