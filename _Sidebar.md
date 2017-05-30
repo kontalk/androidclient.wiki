@@ -4,7 +4,7 @@
 
 
 * **[Desktop client](https://github.com/kontalk/desktopclient-java/wiki)**
-* **[[FAQ]] ([[de|[de] FAQ]], [[sr|[sr] ЧПП]])**
+* **[[FAQ]] ([[de|[de] FAQ]], [[sr|[sr] ЧПП]],[[es|[es] FAQ]],)**
 * **[[The personal key]] ([[de|[de] Der persönliche Schlüssel]], [[sr|[sr] Лични кључ]], [[es|[es] La clave personal]])**
 * **[[Export personal key to another device]] ([[de|[de] Persönlichen Schlüssel zu einem anderen Gerät exportieren]], [[it|[it] Esportare la chiave personale su un altro dispositivo]], [[nl|[nl] Persoonlijke sleutel naar een ander apparaat exporteren]], [[sr|[sr] Извоз личног кључа на други уређај]], [[es|[es] Exportar clave personal a otro dispositivo]])**
 * **[[Android client permissions]] ([[de|[de] Android App Berechtigungen]], [[nl|[nl] Android App permissies]], [[sr|[sr] Дозволе клијента за Андроид]], [[es|[es] Permisos del cliente Android]])**
