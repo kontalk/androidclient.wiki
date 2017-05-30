@@ -10,14 +10,13 @@
 * [¿Puedo chatear con los contactos normales de XMPP/Jabber?](#can-i-chat-with-plain-xmppjabber-contacts)
 
 ## ¿Cómo puedo usar Kontalk en más de un dispositivo?
-Usted tiene que transferir su llave personal de su dispositivo actual al nuevo. Más información en [[this tutorial|Export personal key to another device]].
+Usted tiene que transferir su llave personal de su dispositivo actual al nuevo. Más información en [[este tutorial|Export personal key to another device]].
 
 ## ¿Se almacenarán los datos personales en el servidor?
-Your public key is stored on our servers, which is the public part of your key (hence the name). It is used to authenticate you and encrypt messages to you. The only information stored in the public key is the name you choose at registration. You are free to type in anything you like there.
-Additionally your contact list is saved on server-side.
+Su clave pública se almacena en nuestros servidores, que es la parte pública de su clave (de ahí el nombre). Se utiliza para autenticar y cifrar sus mensajes. La única información almacenada en la clave pública es el nombre que elija en el registro. Usted puede poner el nombre que mas le guste ahí.
+Además, la lista de contactos se guarda del lado del servidor.
 
-Your [[hashed|https://en.wikipedia.org/wiki/Cryptographic_hash_function]] phone number is your Kontalk ID and publicly visible throughout the network.
-
+Su [[hashed|https://en.wikipedia.org/wiki/Cryptographic_hash_function]] número de teléfono es su ID de Kontalk y visible públicamente en toda la red.
 ## ¿Cuál es la clave personal?
 We wrote a [[page explaining just that|The personal key]].
 
