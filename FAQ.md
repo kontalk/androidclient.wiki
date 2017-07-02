@@ -51,4 +51,5 @@ To refresh the contact list they have follow this steps:
 * click the "tree dot menu -> refresh"
 
 And now accept the new key.
+
 BTW. If you have a new phone you can use your already existing account/key by following [this tutorial](https://github.com/kontalk/androidclient/wiki/Export-personal-key-to-another-device).
