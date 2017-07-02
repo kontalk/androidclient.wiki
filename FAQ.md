@@ -8,6 +8,7 @@
 * [Will messages be delivered to offline users?](#will-messages-be-delivered-to-offline-users)
 * [Is it possible to use a pre-existing XMPP/Jabber account of the form username@jabberservice.com with Kontalk clients?](#is-it-possible-to-use-a-pre-existing-xmppjabber-account-of-the-form-usernamejabberservicecom-with-kontalk-clients)
 * [Can I chat with plain XMPP/Jabber contacts?](#can-i-chat-with-plain-xmppjabber-contacts)
+* [I have recreated my key (e.g. I have to new register my number on a new phone). Now my contacts get a "bad key warning". What happens?](#i-have-recreated-my-key-eg-i-have-to-new-register-my-number-on-a-new-phone-now-my-contacts-get-a-bad-key-warning-what-happens)
 
 ## How can I use Kontalk on more then one device?
 You have to transfer your personal key from your current device to the new one. You may read [[this tutorial|Export personal key to another device]].
@@ -39,3 +40,14 @@ No. You always have to register a valid phone number to use Kontalk clients. See
 
 ## Can I chat with plain XMPP/Jabber contacts?
 Yes. You can add any XMPP contacts to the [desktop client](https://github.com/kontalk/desktopclient-java/releases) just by entering their JID and start chatting right away. After synchronizing the contact list these contacts will also be available in the Android app.
+
+## I have recreated my key (e.g. I have to new register my number on a new phone). Now my contacts get a "bad key warning". What happens? 
+Your old key will be invalid and the new key will sendet to your contacts as soon there contact lists will be automatically refreshed. This may take a few hours.
+
+To get immediately the new key they can refresh there contact list manually.
+To refresh the contact list they have follow this steps:
+*open the contactlist "pencil-icon -> new  chat"
+*click the "tree dot menu -> refresh"
+
+And now accept the new key.
+BTW. If you have a new phone you can use your already existing account/key by following [this tutorial](https://github.com/kontalk/androidclient/wiki/Export-personal-key-to-another-device).
