@@ -46,8 +46,9 @@ Your old key will be invalid and the new key will sendet to your contacts as soo
 
 To get immediately the new key they can refresh there contact list manually.
 To refresh the contact list they have follow this steps:
-*open the contactlist "pencil-icon -> new  chat"
-*click the "tree dot menu -> refresh"
+ 
+* open the contactlist "pencil-icon -> new  chat"
+* click the "tree dot menu -> refresh"
 
 And now accept the new key.
 BTW. If you have a new phone you can use your already existing account/key by following [this tutorial](https://github.com/kontalk/androidclient/wiki/Export-personal-key-to-another-device).
