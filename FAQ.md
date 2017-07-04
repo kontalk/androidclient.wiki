@@ -8,7 +8,7 @@
 * [Will messages be delivered to offline users?](#will-messages-be-delivered-to-offline-users)
 * [Is it possible to use a pre-existing XMPP/Jabber account of the form username@jabberservice.com with Kontalk clients?](#is-it-possible-to-use-a-pre-existing-xmppjabber-account-of-the-form-usernamejabberservicecom-with-kontalk-clients)
 * [Can I chat with plain XMPP/Jabber contacts?](#can-i-chat-with-plain-xmppjabber-contacts)
-* [I have recreated my key (i.e. I registered my number on a new phone). Now my contacts get a "bad key warning". What's happening?](#todo)
+* [I have recreated my key (i.e. I registered my number on a new phone). Now my contacts get a "bad key warning". What's happening?](#i-have-recreated-my-key-ie-i-registered-my-number-on-a-new-phone-now-my-contacts-get-a-bad-key-warning-whats-happening)
 
 ## How can I use Kontalk on more then one device?
 You have to transfer your personal key from your current device to the new one. You may read [[this tutorial|Export personal key to another device]].
