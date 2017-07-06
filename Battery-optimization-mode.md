@@ -1,6 +1,6 @@
 Kontalk will ask you to be put in the battery optimization whitelist, so the system will not disable it when not used.
 
-Android 6.0 Marshmallow introduced a new power-saving feature called [Doze mode](https://developer.android.com/training/monitoring-device-state/doze-standby.html). This feature allows the system to defer background activity for apps when the device is unused for long periods of time. Among other things, it totally blocks network connections for background apps.
+Android 6.0 Marshmallow introduced a new power-saving feature called [Doze mode](https://developer.android.com/training/monitoring-device-state/doze-standby.html). This feature allows the system to defer background activity for apps when the device is unused for long periods of time. Among other things, it totally suspends network connections for background apps.
 
 Kontalk needs network connection and Doze mode is not really designed for instant messaging apps, [unless they pass through their (proprietary) communication channel](https://developer.android.com/training/monitoring-device-state/doze-standby.html#using_fcm). Technically it's a good thing, but since Kontalk is a distributed network and a FLOSS project, we can't really rely on a Google to work.
 
