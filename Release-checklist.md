@@ -1,6 +1,6 @@
 This is the standard checklist to follow when a new release of Kontalk Android client is released.
 
-* rename "Next" milestone to <version_name>
+* rename "Next" milestone to <version_name> and close it
 * create new "Next" milestone
 * `git release begin <version_name> <version_code>`
 * update CHANGELOG.md
