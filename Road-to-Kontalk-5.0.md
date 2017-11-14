@@ -1,4 +1,4 @@
-Kontalk is starting to become a big project and lately it's been growing a bit uncontrollably. Some refactoring is needed a this stage, before implementing OMEMO, expected for version 5.0.
+Kontalk is starting to become a big project and lately it's been growing a bit uncontrollably. Some refactoring is needed at this stage, before implementing OMEMO which is expected for version 5.0.
 Special care must be taken for:
 
 * modularization of app components, especially for the UI part
