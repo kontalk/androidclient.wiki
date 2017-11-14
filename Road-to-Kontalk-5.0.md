@@ -11,3 +11,7 @@ Special care must be taken for:
 * support for multiple encryption methods
 * refactor compose fragments after having modularized everything inside it. Ok for the common parent class, but the father was designed too much "to be for the children"
 * unit and automated tests
+
+The redesign will happen gradually within the 4.x series, until OMEMO is completed and 5.0 will be released.
+
+This page will contain technical design notes about this major redesign of the app.
