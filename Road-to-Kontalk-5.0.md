@@ -6,7 +6,7 @@ Special care must be taken for:
 * move the message center to another process
 * convert Smack classes into Smack managers
 * use DI for UI views (also investigate other uses to simplify code)
-* use a database library or build something easier to use without exposing too much low-level stuff
+* use a database library or build something easier to use without exposing too much low-level stuff (keep in mind that the messages content provider will be exposed one day)
 * read contact information directly from system contacts (that is, store only phone:hash associations)
 * support for multiple encryption methods
 * refactor compose fragments after having modularized everything inside it. Ok for the common parent class, but the father was designed too much "to be for the children"
