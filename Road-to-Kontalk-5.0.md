@@ -15,3 +15,7 @@ Special care must be taken for:
 The redesign will happen gradually within the 4.x series, until OMEMO is completed and 5.0 will be released.
 
 This page will contain technical design notes about this major redesign of the app.
+
+## Messages content provider
+
+The messages content provider will be exposed one day, so the current use of cursors and a content provider can't be dismantled. Using an ORM in this case would be counter-productive (unless the ORM itself interfaces with the content provider, but that's an extra layer we don't want), so a good thing to do here would be to simplify the messages provider itself. It currently makes use of many things such as triggers, workarounds, tricks on the ContentValues objects it receives for inserts/updates. TODO TODO TODO
