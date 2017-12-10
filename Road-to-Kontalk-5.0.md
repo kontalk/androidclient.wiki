@@ -9,7 +9,7 @@ Special care must be taken for:
 * use a database library or build something easier to use without exposing too much low-level stuff (keep in mind that the messages content provider will be exposed one day)
 * read contact information directly from system contacts (that is, store only phone:hash associations)
 * support for multiple encryption methods
-* refactor compose fragments after having modularized everything inside it. Ok for the common parent class, but the father was designed too much "to be for the children"
+* refactor compose fragments after having modularized everything inside it. Ok for the common parent class, but the parent was designed too much "to be for the children"
 * unit and automated tests
 
 The redesign will happen gradually within the 4.x series, until OMEMO is completed and 5.0 will be released.
