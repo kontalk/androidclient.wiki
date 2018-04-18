@@ -1,3 +1,5 @@
+> This page must not be translated. Also please do not edit if you are not a Kontalk developer.
+
 Kontalk is starting to become a big project and lately it's been growing a bit uncontrollably. Some refactoring is needed at this stage, before implementing OMEMO which is expected for version 5.0.
 Special care must be taken for:
 
