@@ -10,6 +10,7 @@ In this wiki you may find some help pages for both users and developers.
 * [[Export personal key to another device]]
 * [[Android client permissions]]
 * [[Connection policy]]
+* [KPN privacy policy](https://github.com/kontalk/network/blob/master/docs/privacy.md)
 
 ### Contribute ###
 If you want to contribute to the development, pulls are welcome of course. Please follow our [[development rules]] and [[branching workflow]].  
